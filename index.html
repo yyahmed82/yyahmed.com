@@ -25,7 +25,7 @@
 /* Plan: a network schematic. One signal line runs through the page; mono labels like a NOC board; wide Archivo for names of things. */
 :root{color-scheme:dark;--bg:#070B14;--surface:#0E1524;--surface2:#131D31;--ink:#EEF2F8;--muted:#8D9BB4;--line:#1E2A40;--accent:#4C8DFF;--signal:#22D3EE;--soft:#16213A;--glow:rgba(76,141,255,.35);
 --display:"Archivo","Arial Narrow",Arial,sans-serif;--body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
-:root[data-theme="light"]{color-scheme:light;--bg:#F4F6FB;--surface:#FFFFFF;--surface2:#EEF2F9;--ink:#0B1220;--muted:#56637D;--line:#DCE2EE;--accent:#2563EB;--signal:#0891B2;--soft:#E7EDF8;--glow:rgba(37,99,235,.22)}
+:root[data-theme="light"]{color-scheme:light;--bg:#F4F6FB;--surface:#FFFFFF;--surface2:#EEF2F9;--ink:#0B1220;--muted:#56637D;--line:#DCE2EE;--accent:#2563EB;--signal:#0E7490;--soft:#E7EDF8;--glow:rgba(37,99,235,.22)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--body);transition:background-color .4s,color .4s}
 h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.1}
@@ -274,7 +274,7 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
 
   <h2 class="hh">Government, regulatory, financial and business integrations</h2>
   <p class="intro">The outside systems every Saudi telecom order depends on.</p>
-  <div class="scroll"><table class="itable">
+  <div class="scroll" tabindex="0" role="region" aria-label="Integrations table"><table class="itable">
     <thead><tr><th>Area</th><th>Systems</th><th>Used for</th><th>Typical pattern</th></tr></thead>
     <tbody>
       <tr><td>Identity</td><td>Nafath, Absher, Semati</td><td>Sign-in with national digital identity, one-time codes, and biometric verification before a SIM or line is issued</td><td>Synchronous API with a customer approval step</td></tr>
@@ -408,27 +408,98 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
 <section class="view sec" id="portfolio"><div class="wrap">
   <p class="mono">Portfolio</p>
   <h2>Platforms I led or built</h2>
-  <p class="intro">Described at architecture level. Nothing here discloses an employer's internal data.</p>
-
-  <div class="grp"><h3>Telecom</h3>
-    <div class="proj"><div><h4>Operator digital channels</h4><div class="role">Head of Digital Operations · Salam</div></div><div><p>Operational governance and service reliability for the apps, sites, online shop and dealer portals that carry a telecom operator's digital sales, activations and payments, across mobile and fibre.</p><ul class="chips"><li>Multi-vendor governance</li><li>Release control</li><li>Incident command</li><li>Peak readiness</li></ul></div></div>
-    <div class="proj"><div><h4>Sales operations console</h4><div class="role">Conceived, designed and built in-house</div></div><div><p>One role-scoped console across several sales journeys: a live error board, dealer and partner dashboards, a payment-flow map and governed alerting. It replaced chat-group escalation and cut failure diagnosis from hours to minutes.</p><ul class="chips"><li>Next.js and TypeScript</li><li>PostgreSQL</li><li>Role-based access</li><li>PII masking</li><li>AI-assisted delivery</li></ul></div></div>
-    <div class="proj"><div><h4>Consent and partner gateways</h4><div class="role">Designed and built in-house</div></div><div><p>A paperless customer-consent workflow with a full audit trail, and a secure gateway that lets outside agencies exchange updates without touching the CRM.</p><ul class="chips"><li>Two-factor sign-in</li><li>Two-level approvals</li><li>Audit log</li><li>Arabic and English</li></ul></div></div>
-    <div class="proj"><div><h4>Telecom web and back-end integration</h4><div class="role">Senior Developer and Technical Lead · Ooredoo</div></div><div><p>Enterprise APIs between customer-facing platforms and Oracle systems, and the migration of large operator web properties.</p><ul class="chips"><li>Oracle integration</li><li>API design</li><li>Platform migration</li></ul></div></div>
+  <p class="intro">Architecture level only. No employer-internal data.</p>
+  <div class="kpis pf-kpis rv">
+    <div><strong data-to="13">13</strong><span>platforms led or built</span></div>
+    <div><strong data-to="5">5</strong><span>built in-house, 3 in production</span></div>
+    <div><strong data-to="779" data-suf="K+">779K+</strong><span>citizens trained · SDAIA programmes</span></div>
+    <div><strong data-to="60" data-suf="K+">60K+</strong><span>students · King Khalid University</span></div>
+    <div><strong data-to="20" data-suf="+">20+</strong><span>providers · FutureSkills</span></div>
+    <div><strong data-to="7">7</strong><span>academic journals</span></div>
   </div>
-
-  <div class="grp"><h3>National platforms</h3>
-    <div class="proj"><div><h4>FutureSkills</h4><div class="role">Digital Platforms Lead · MCIT · <a href="https://futureskills.mcit.gov.sa" target="_blank" rel="noopener">futureskills.mcit.gov.sa</a></div></div><div><p>Saudi Arabia's national digital-skills portal: public catalogue, registration and self-learning, aligned to the SFIA skills framework and fed by providers such as Microsoft, Cisco, Oracle and Huawei.</p><ul class="chips"><li>Learning platform</li><li>Elm integration</li><li>Provider catalogue</li></ul></div></div>
-    <div class="proj"><div><h4>Code</h4><div class="role">Digital Platforms Lead · MCIT · <a href="https://code.mcit.gov.sa" target="_blank" rel="noopener">code.mcit.gov.sa</a></div></div><div><p>The digital home of the ministry's Digital Entrepreneurship Center: programmes, incubation and events for technology startups.</p><ul class="chips"><li>Programme workflows</li><li>Event management</li><li>Custom modules</li></ul></div></div>
-    <div class="proj"><div><h4>SDAIA Academy</h4><div class="role">Senior Manager and Lead Architect · SDAIA</div></div><div><p>The public platform for the Academy's national data and AI training programmes, with national sign-in and edX-based course delivery.</p><ul class="chips"><li>Oracle Cloud</li><li>Nafath</li><li>edX</li><li>DevOps</li></ul></div></div>
-  </div>
-
-  <div class="grp"><h3>King Khalid University</h3>
-    <div class="proj"><div><h4>University portal and colleges platform</h4><div class="role">Digital Platforms Lead · <a href="https://www.kku.edu.sa" target="_blank" rel="noopener">kku.edu.sa</a></div></div><div><p>The main public and internal web presence for a university of more than 60,000 students across 26 colleges, with a shared platform every college runs on.</p><ul class="chips"><li>Drupal</li><li>Single sign-on</li><li>Multi-site platform</li></ul></div></div>
-    <div class="proj"><div><h4>University Journals</h4><div class="role">Architect · <a href="https://journals.kku.edu.sa" target="_blank" rel="noopener">journals.kku.edu.sa</a></div></div><div><p>A publishing system for manuscripts, authors and reviewers with multi-level editorial workflows and payments, running seven journals.</p><ul class="chips"><li>Editorial workflow</li><li>Payments</li><li>Peer review</li></ul></div></div>
-    <div class="proj"><div><h4>Internal systems</h4><div class="role">Lead · about ten years</div></div><div><p>Conferences, internal communications, attendance by QR code, certificate issuing and workflow systems, integrated with national identity and the academic system.</p><ul class="chips"><li>Nafath and Elm</li><li>LDAP and CAS</li><li>REST and SOAP</li><li>MySQL clusters</li></ul></div></div>
-  </div>
+  <div class="pf-filter rv" role="group" aria-label="Filter projects"><button class="on" data-f="all">All<b>13</b></button><button class="" data-f="telecom">Telecom<b>7</b></button><button class="" data-f="gov">Government<b>3</b></button><button class="" data-f="edu">Education<b>3</b></button><button class="" data-f="inh">Built in-house<b>5</b></button></div>
+  <div class="pf-grid" id="pfGrid"><article class="pf-card rv big" data-s="telecom inh" data-id="console" tabindex="0" role="button" aria-haspopup="dialog">
+  <div class="pf-top"><span class="mono">Telecom · In-house</span><span class="st prod">Production</span></div>
+  <svg class="pf-mock" viewBox="0 0 300 150" aria-hidden="true"><rect x="1" y="1" width="298" height="148" rx="10" class="m-frame"/><rect x="12" y="14" width="60" height="122" rx="6" class="m-side"/><g class="m-rows"><rect x="84" y="14" width="64" height="34" rx="6"/><rect x="156" y="14" width="64" height="34" rx="6"/><rect x="228" y="14" width="60" height="34" rx="6"/></g><path class="m-line" d="M86 120 L110 104 L134 110 L158 86 L182 92 L206 70 L230 78 L254 60 L286 66"/><g class="m-err"><circle cx="206" cy="70" r="5"/><circle cx="254" cy="60" r="5"/></g></svg><h3>Sales operations console</h3><p>Live error board and payment-flow map across sales journeys.</p>
+  <div class="pf-n"><strong>5</strong><span>sales journeys in one console</span></div>
+  <ul class="chips"><li>Next.js</li><li>PostgreSQL</li><li>PII masking</li></ul>
+  <span class="pf-open">Details <i aria-hidden="true">→</i></span><div class="pf-more" hidden><p class="mono">Conceived, designed and built in-house · Salam</p><dl><dt>Challenge</dt><dd>Failures surfaced in chat groups; diagnosis took hours.</dd><dt>What I did</dt><dd>One role-scoped console: error board, dealer dashboards, payment-flow map, governed alerts.</dd><dt>Result</dt><dd>Failure diagnosis from hours to minutes.</dd></dl><ul class="chips"><li class=me>Next.js</li><li class=me>TypeScript</li><li class=me>PostgreSQL</li><li class=me>Role-based access</li><li class=me>PII masking</li><li class=me>AI-assisted delivery</li></ul></div>
+</article><article class="pf-card rv" data-s="telecom" data-id="channels" tabindex="0" role="button" aria-haspopup="dialog">
+  <div class="pf-top"><span class="mono">Telecom</span><span class="st gov">Governed</span></div>
+  <h3>Operator digital channels</h3><p>Apps, web, eShop and dealer portals for mobile and fibre.</p>
+  <div class="pf-n"><strong>2</strong><span>lines of business · mobile and fixed</span></div>
+  <ul class="chips"><li>Multi-vendor</li><li>Release control</li><li>Peak readiness</li></ul>
+  <span class="pf-open">Details <i aria-hidden="true">→</i></span><div class="pf-more" hidden><p class="mono">Head of Digital Operations · Salam</p><dl><dt>Challenge</dt><dd>Digital sales, activations and payments across many vendors and channels.</dd><dt>What I did</dt><dd>Operational governance, incident command and release control.</dd><dt>Result</dt><dd>Readiness playbooks for Ramadan, Hajj and National Day peaks.</dd></dl><ul class="chips"><li class=me>Multi-vendor governance</li><li class=me>Incident command</li><li class=me>Release control</li><li class=me>Observability</li></ul></div>
+</article><article class="pf-card rv" data-s="telecom inh" data-id="undertaking" tabindex="0" role="button" aria-haspopup="dialog">
+  <div class="pf-top"><span class="mono">Telecom · In-house</span><span class="st prod">Production</span></div>
+  <h3>Undertaking consent system</h3><p>Paperless consent journey for the fraud team.</p>
+  <div class="pf-n"><strong>0</strong><span>paper forms left in the process</span></div>
+  <ul class="chips"><li>Secure sign-in</li><li>Audit trail</li><li>Daily report</li></ul>
+  <span class="pf-open">Details <i aria-hidden="true">→</i></span><div class="pf-more" hidden><p class="mono">Built end to end · Salam</p><dl><dt>Challenge</dt><dd>Customer undertakings ran on paper.</dd><dt>What I did</dt><dd>Digital consent journey with secure sign-in and a full audit trail.</dd><dt>Result</dt><dd>Paper removed; automated daily operations report.</dd></dl><ul class="chips"><li class=me>Secure sign-in</li><li class=me>Audit trail</li><li class=me>Automated reporting</li></ul></div>
+</article><article class="pf-card rv" data-s="telecom inh" data-id="collections" tabindex="0" role="button" aria-haspopup="dialog">
+  <div class="pf-top"><span class="mono">Telecom · In-house</span><span class="st beta">Beta</span></div>
+  <h3>Collections agency gateway</h3><p>Secure portal for external collection agencies.</p>
+  <div class="pf-n"><strong>2</strong><span>levels of user approval</span></div>
+  <ul class="chips"><li>2FA</li><li>Audit log</li><li>Arabic · English</li></ul>
+  <span class="pf-open">Details <i aria-hidden="true">→</i></span><div class="pf-more" hidden><p class="mono">Built from the business RFP · Salam</p><dl><dt>Challenge</dt><dd>Agencies needed contract access without CRM exposure.</dd><dt>What I did</dt><dd>Gateway for submissions and contract retrieval, with two-level user approval.</dd><dt>Result</dt><dd>Partners work without touching the CRM.</dd></dl><ul class="chips"><li class=me>Two-factor sign-in</li><li class=me>Two-level approval</li><li class=me>Audit log</li><li class=me>Bilingual</li></ul></div>
+</article><article class="pf-card rv" data-s="telecom inh" data-id="towers" tabindex="0" role="button" aria-haspopup="dialog">
+  <div class="pf-top"><span class="mono">Telecom · In-house</span><span class="st prod">Production</span></div>
+  <h3>Towers map</h3><p>Map-based portal of tower sites with filters and drill-downs.</p>
+  <div class="pf-n"><strong>KSA</strong><span>nationwide site map</span></div>
+  <ul class="chips"><li>Maps</li><li>Drill-downs</li><li>Privacy-preserving</li></ul>
+  <span class="pf-open">Details <i aria-hidden="true">→</i></span><div class="pf-more" hidden><p class="mono">Built in-house · Salam</p><dl><dt>Challenge</dt><dd>Teams needed one shared view of tower sites.</dd><dt>What I did</dt><dd>Map portal with filters and drill-downs, enriched with usage data without exposing personal data.</dd><dt>Result</dt><dd>One shared view, in production.</dd></dl><ul class="chips"><li class=me>Interactive maps</li><li class=me>Filters</li><li class=me>Privacy-preserving enrichment</li></ul></div>
+</article><article class="pf-card rv" data-s="telecom inh" data-id="plm" tabindex="0" role="button" aria-haspopup="dialog">
+  <div class="pf-top"><span class="mono">Telecom · In-house</span><span class="st pend">Launch pending</span></div>
+  <h3>PLM platform</h3><p>Product lifecycle management for the business team.</p>
+  <div class="pf-n"><strong>E2E</strong><span>designed and built end to end</span></div>
+  <ul class="chips"><li>Product lifecycle</li><li>Workflow</li><li>Catalogue</li></ul>
+  <span class="pf-open">Details <i aria-hidden="true">→</i></span><div class="pf-more" hidden><p class="mono">Built end to end · Salam</p><dl><dt>Challenge</dt><dd>Product changes ran on a legacy portal.</dd><dt>What I did</dt><dd>Lifecycle platform built end to end for the business team.</dd><dt>Result</dt><dd>Ready to replace the legacy portal.</dd></dl><ul class="chips"><li class=me>Workflow</li><li class=me>Product catalogue</li><li class=me>Next.js</li></ul></div>
+</article><article class="pf-card rv" data-s="telecom" data-id="ooredoo" tabindex="0" role="button" aria-haspopup="dialog">
+  <div class="pf-top"><span class="mono">Telecom</span><span class="st del">Delivered</span></div>
+  <h3>Telecom web and Oracle integration</h3><p>APIs from customer platforms to Oracle back ends.</p>
+  <div class="pf-n"><strong>2</strong><span>countries · Tunisia and Qatar</span></div>
+  <ul class="chips"><li>Oracle</li><li>API design</li><li>Migration</li></ul>
+  <span class="pf-open">Details <i aria-hidden="true">→</i></span><div class="pf-more" hidden><p class="mono">Senior Developer and Technical Lead · Ooredoo</p><dl><dt>Challenge</dt><dd>Customer platforms needed reliable links to Oracle back ends.</dd><dt>What I did</dt><dd>Designed enterprise APIs and led web platform migrations.</dd><dt>Result</dt><dd>Modernised operator web properties, teams in Tunis and Paris.</dd></dl><ul class="chips"><li class=me>Oracle integration</li><li class=me>API design</li><li class=me>Platform migration</li></ul></div>
+</article><article class="pf-card rv" data-s="gov" data-id="sdaia" tabindex="0" role="button" aria-haspopup="dialog">
+  <div class="pf-top"><span class="mono">Government</span><span class="st live">Live</span></div>
+  <h3>SDAIA Academy</h3><p>Public platform for national data and AI programmes.</p>
+  <div class="pf-n"><strong>779K+</strong><span>citizens trained · public programme figure</span></div>
+  <ul class="chips"><li>Oracle Cloud</li><li>Nafath</li><li>edX</li></ul>
+  <span class="pf-open">Details <i aria-hidden="true">→</i></span><div class="pf-more" hidden><p class="mono">Senior Manager and Lead Architect · SDAIA</p><dl><dt>Challenge</dt><dd>National AI programmes needed one public platform.</dd><dt>What I did</dt><dd>Led architecture and delivery on OCI with Nafath sign-in and edX courses.</dd><dt>Result</dt><dd>Platform foundation for 4 national programmes.</dd></dl><ul class="chips"><li class=me>Oracle Cloud (OCI)</li><li class=me>Nafath</li><li class=me>edX</li><li class=me>DevOps</li></ul></div>
+</article><article class="pf-card rv" data-s="gov" data-id="futureskills" tabindex="0" role="button" aria-haspopup="dialog">
+  <div class="pf-top"><span class="mono">Government</span><span class="st live">Live</span></div>
+  <h3>FutureSkills</h3><p>Saudi Arabia&#x27;s national digital-skills portal.</p>
+  <div class="pf-n"><strong>20+</strong><span>global and local training providers</span></div>
+  <ul class="chips"><li>Drupal · Opigno</li><li>Elm API</li><li>SFIA</li></ul>
+  <span class="pf-open">Details <i aria-hidden="true">→</i></span><div class="pf-more" hidden><p class="mono">Digital Platforms Lead · MCIT</p><dl><dt>Challenge</dt><dd>Many providers, one national catalogue.</dd><dt>What I did</dt><dd>Delivered catalogue, registration and self-learning, aligned to SFIA.</dd><dt>Result</dt><dd>Microsoft, Cisco, Oracle, Huawei and more on one portal.</dd></dl><ul class="chips"><li class=me>Drupal</li><li class=me>Opigno</li><li class=me>Elm integration</li><li class=me>Provider catalogue</li></ul><a class="pf-link" href="https://futureskills.mcit.gov.sa" target="_blank" rel="noopener">futureskills.mcit.gov.sa ↗</a></div>
+</article><article class="pf-card rv" data-s="gov" data-id="code" tabindex="0" role="button" aria-haspopup="dialog">
+  <div class="pf-top"><span class="mono">Government</span><span class="st live">Live</span></div>
+  <h3>Code</h3><p>Home of MCIT&#x27;s Digital Entrepreneurship Center.</p>
+  <div class="pf-n"><strong>Startups</strong><span>programmes · incubation · events</span></div>
+  <ul class="chips"><li>Programme workflows</li><li>Events</li><li>Custom modules</li></ul>
+  <span class="pf-open">Details <i aria-hidden="true">→</i></span><div class="pf-more" hidden><p class="mono">Digital Platforms Lead · MCIT</p><dl><dt>Challenge</dt><dd>Startup programmes needed one digital home.</dd><dt>What I did</dt><dd>Delivered programme, incubation and event workflows.</dd><dt>Result</dt><dd>The ministry&#x27;s entrepreneurship platform.</dd></dl><ul class="chips"><li class=me>Programme workflows</li><li class=me>Event management</li><li class=me>Custom modules</li></ul><a class="pf-link" href="https://code.mcit.gov.sa" target="_blank" rel="noopener">code.mcit.gov.sa ↗</a></div>
+</article><article class="pf-card rv" data-s="edu" data-id="kku" tabindex="0" role="button" aria-haspopup="dialog">
+  <div class="pf-top"><span class="mono">Education</span><span class="st live">Live</span></div>
+  <h3>University portal and colleges platform</h3><p>One platform for the university and its colleges.</p>
+  <div class="pf-n"><strong>60K+</strong><span>students · 26 colleges</span></div>
+  <ul class="chips"><li>Drupal</li><li>Single sign-on</li><li>Multi-site</li></ul>
+  <span class="pf-open">Details <i aria-hidden="true">→</i></span><div class="pf-more" hidden><p class="mono">Digital Platforms Lead · King Khalid University</p><dl><dt>Challenge</dt><dd>26 colleges, one consistent web presence.</dd><dt>What I did</dt><dd>Led the portal and a shared multi-site platform; ran major migrations.</dd><dt>Result</dt><dd>Every college on one platform.</dd></dl><ul class="chips"><li class=me>Drupal 7 → 10</li><li class=me>Single sign-on</li><li class=me>Multi-site</li></ul><a class="pf-link" href="https://www.kku.edu.sa" target="_blank" rel="noopener">www.kku.edu.sa ↗</a></div>
+</article><article class="pf-card rv" data-s="edu" data-id="journals" tabindex="0" role="button" aria-haspopup="dialog">
+  <div class="pf-top"><span class="mono">Education</span><span class="st live">Live</span></div>
+  <h3>University Journals</h3><p>Manuscripts, peer review and payments.</p>
+  <div class="pf-n"><strong>7</strong><span>journals on one platform</span></div>
+  <ul class="chips"><li>Peer review</li><li>Payments</li><li>Workflow</li></ul>
+  <span class="pf-open">Details <i aria-hidden="true">→</i></span><div class="pf-more" hidden><p class="mono">Architect · King Khalid University</p><dl><dt>Challenge</dt><dd>Journals ran separate, manual editorial processes.</dd><dt>What I did</dt><dd>Architected submissions, multi-level review and payments.</dd><dt>Result</dt><dd>Seven journals, several now published internationally with Emerald.</dd></dl><ul class="chips"><li class=me>Editorial workflow</li><li class=me>Payments</li><li class=me>Peer review</li></ul><a class="pf-link" href="https://journals.kku.edu.sa" target="_blank" rel="noopener">journals.kku.edu.sa ↗</a></div>
+</article><article class="pf-card rv" data-s="edu" data-id="kkuint" tabindex="0" role="button" aria-haspopup="dialog">
+  <div class="pf-top"><span class="mono">Education</span><span class="st del">Delivered</span></div>
+  <h3>University internal systems</h3><p>Conferences, QR attendance, certificates and workflows.</p>
+  <div class="pf-n"><strong>5,200+</strong><span>faculty and staff users</span></div>
+  <ul class="chips"><li>Nafath · Elm</li><li>LDAP · CAS</li><li>QR</li></ul>
+  <span class="pf-open">Details <i aria-hidden="true">→</i></span><div class="pf-more" hidden><p class="mono">Lead · King Khalid University</p><dl><dt>Challenge</dt><dd>Internal processes ran on paper and email.</dd><dt>What I did</dt><dd>Built workflow systems integrated with national identity and the academic system.</dd><dt>Result</dt><dd>Digital attendance, certificates and approvals.</dd></dl><ul class="chips"><li class=me>Nafath and Elm</li><li class=me>LDAP and CAS</li><li class=me>REST and SOAP</li><li class=me>MySQL clusters</li></ul></div>
+</article></div>
+  <p class="mono pf-note">Select a card for challenge, approach and result.</p>
 </div></section>
+<dialog class="pf-dlg" id="pfDlg" aria-labelledby="pfDlgT"><div class="pf-dlg-in"><button class="pf-x" id="pfX" aria-label="Close">×</button><div class="pf-dlg-top" id="pfDlgTop"></div><h3 id="pfDlgT"></h3><div id="pfDlgBody"></div></div></dialog>
 
 <!-- OPERATIONS -->
 <style>
@@ -454,53 +525,49 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
 </style>
 <section class="view sec" id="leadership"><div class="wrap">
   <p class="mono">Leadership</p>
-  <h2>How I run a digital operation</h2>
-  <p class="intro">Instrument. Detect. Respond. Learn. Change safely.</p>
-  <div class="loop">
-    <div><span class="mono">01</span><b>Instrument</b><p>Trace every customer journey across systems and add synthetic checks on the paths that earn money.</p><span class="t">Instana · Datadog · Prometheus · ELK</span></div>
-    <div><span class="mono">02</span><b>Detect</b><p>Alert on business signals first: activations, payment success, order fallout. Infrastructure alerts come second.</p><span class="t">Grafana alerting · anomaly detection</span></div>
-    <div><span class="mono">03</span><b>Respond</b><p>One incident owner, one channel, clear severity levels. Each alert maps to a ticket and an owning team.</p><span class="t">ServiceNow · ChatOps · SMS</span></div>
-    <div><span class="mono">04</span><b>Learn</b><p>Root cause for every major incident, with the fix tracked to closure and reviewed with the vendor.</p><span class="t">RCA · problem management</span></div>
-    <div><span class="mono">05</span><b>Change safely</b><p>Releases go through change approval with a tested rollback and watched closely after go-live.</p><span class="t">CAB · Jira · CI/CD</span></div>
+  <h2>How I lead a digital operation</h2>
+  <p class="intro">Business signals first. One owner per incident. Fix causes, not tickets.</p>
+  <div class="kpis lp-kpis rv">
+    <div><strong data-to="20" data-suf="+">20+</strong><span>years leading delivery</span></div>
+    <div><strong>24×7</strong><span>operations and incident command</span></div>
+    <div><strong data-to="5">5</strong><span>platforms built in-house</span></div>
+    <div><strong>1–2 wk</strong><span>release cadence</span></div>
+    <div><strong data-to="3">3</strong><span>sectors led</span></div>
+    <div><strong>PSM I</strong><span>certified Scrum Master</span></div>
   </div>
 
-  <style>.wall{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:28px}
-  .wall div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;transition:transform .2s,border-color .2s}
-  .wall div:hover{transform:translateY(-3px);border-color:var(--accent)}
-  .wall strong{display:block;font:700 16px var(--display);font-stretch:108%}.wall span{font:500 11px var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}</style>
-  <div class="wall">
-    <div><strong>IBM Instana</strong><span>APM · tracing</span></div>
-    <div><strong>Datadog</strong><span>Observability</span></div>
-    <div><strong>Grafana</strong><span>Dashboards · alerts</span></div>
-    <div><strong>Prometheus</strong><span>Metrics</span></div>
-    <div><strong>ELK</strong><span>Logs · search</span></div>
-    <div><strong>Synthetics</strong><span>Journey probes</span></div>
-    <div><strong>ServiceNow</strong><span>ITSM · incidents</span></div>
-    <div><strong>Jira</strong><span>Agile delivery</span></div>
-    <div><strong>CI/CD</strong><span>GitLab · Jenkins</span></div>
-    <div><strong>Kubernetes</strong><span>Docker · cloud-native</span></div>
-    <div><strong>Oracle Cloud</strong><span>OCI</span></div>
-    <div><strong>ChatOps</strong><span>Alerts · SMS · mail</span></div>
-  </div>
-  <div class="two">
-    <div>
-      <h3>What a good operations dashboard shows</h3>
-      <div class="board" aria-label="Dashboard layout sketch">
-        <div class="row biz"><span class="mono">Business</span><ul><li>Activations per hour</li><li>Payment success</li><li>Order fallout</li></ul></div>
-        <div class="row"><span class="mono">Journeys</span><ul><li>Step-by-step funnel</li><li>Error board by step</li><li>Slowest calls</li></ul></div>
-        <div class="row"><span class="mono">Partners</span><ul><li>Identity services</li><li>Payment gateways</li><li>Regulator APIs</li></ul></div>
-        <div class="row"><span class="mono">Platform</span><ul><li>Availability</li><li>Latency</li><li>Saturation</li></ul></div>
-        <div class="row"><span class="mono">Vendors</span><ul><li>SLA scorecard</li><li>Open root causes</li><li>Release calendar</li></ul></div>
-      </div>
-      <p class="mono" style="margin-top:8px">Layout sketch · no real data</p>
+  <h2 class="hh rv">The operating loop</h2>
+  <div class="lp-loop rv">
+    <div class="lp-ring" id="lpRing">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="lp-track" cx="50" cy="50" r="38"/><circle class="lp-arc" id="lpArc" cx="50" cy="50" r="38"/></svg>
+      <div class="lp-core"><span class="mono">Continuous</span><b>Operate</b><small id="lpCount">01 / 05</small></div>
+      <button class="lp-node on" data-i="0" style="left:50.0%;top:12.0%"><b>01</b><span>Instrument</span></button><button class="lp-node" data-i="1" style="left:86.1%;top:38.3%"><b>02</b><span>Detect</span></button><button class="lp-node" data-i="2" style="left:72.3%;top:80.7%"><b>03</b><span>Respond</span></button><button class="lp-node" data-i="3" style="left:27.7%;top:80.7%"><b>04</b><span>Learn</span></button><button class="lp-node" data-i="4" style="left:13.9%;top:38.3%"><b>05</b><span>Change safely</span></button>
     </div>
-    <div>
-      <h3>Leading teams and vendors</h3>
-      <div class="skills">
-        <div><strong>Agile</strong><ul class="chips"><li class="me">Scrum Master (PSM I)</li><li>Sprints</li><li>Jira</li><li>1–2 week releases</li></ul></div>
-        <div><strong>ITSM</strong><ul class="chips"><li class="me">ServiceNow</li><li>Incident</li><li>Problem</li><li>Change · CAB</li><li>24x7 NOC</li></ul></div>
-        <div><strong>Vendors</strong><ul class="chips"><li class="me">SLA scorecards</li><li>RCA closure</li><li>Escalation rules</li><li>Multi-vendor squads</li></ul></div>
-        <div><strong>Leadership</strong><ul class="chips"><li class="me">C-level reporting</li><li>Risk posture</li><li>Peak readiness</li><li>Security scanning</li></ul></div>
+    <div class="lp-steps" aria-live="polite"><article class="lp-step on" data-i="0"><span class="mono">Step 01 / 05</span><h3>Instrument</h3><p>Trace every money path end to end.</p><div class="lp-watch"><span class="mono">Signal I watch</span><b>Journey traces · synthetic probes</b></div><ul class="chips"><li class=me>Instana</li><li class=me>Datadog</li><li class=me>Prometheus</li><li class=me>ELK</li></ul></article><article class="lp-step" data-i="1"><span class="mono">Step 02 / 05</span><h3>Detect</h3><p>Alert on business signals before servers.</p><div class="lp-watch"><span class="mono">Signal I watch</span><b>Activations · payment success · order fallout</b></div><ul class="chips"><li class=me>Grafana alerting</li><li class=me>AIOps anomaly detection</li></ul></article><article class="lp-step" data-i="2"><span class="mono">Step 03 / 05</span><h3>Respond</h3><p>One owner, one channel, clear severity.</p><div class="lp-watch"><span class="mono">Signal I watch</span><b>Time to acknowledge · time to restore</b></div><ul class="chips"><li class=me>ServiceNow</li><li class=me>ChatOps</li><li class=me>SMS</li></ul></article><article class="lp-step" data-i="3"><span class="mono">Step 04 / 05</span><h3>Learn</h3><p>Every major incident closes with a root cause.</p><div class="lp-watch"><span class="mono">Signal I watch</span><b>Open RCAs · repeat incidents</b></div><ul class="chips"><li class=me>Problem management</li><li class=me>Vendor RCA review</li></ul></article><article class="lp-step" data-i="4"><span class="mono">Step 05 / 05</span><h3>Change safely</h3><p>Approved change, tested rollback, watched go-live.</p><div class="lp-watch"><span class="mono">Signal I watch</span><b>Change failure rate · rollbacks</b></div><ul class="chips"><li class=me>CAB</li><li class=me>Jira</li><li class=me>CI/CD</li></ul></article><div class="lp-prog"><i id="lpBar"></i></div></div>
+  </div>
+
+  <h2 class="hh rv">Capabilities</h2>
+  <div class="lp-tabs rv" role="tablist"><button class="lp-tab on" data-t="Lead" role="tab" aria-selected="true">Lead</button><button class="lp-tab" data-t="Transform" role="tab" aria-selected="false">Transform</button><button class="lp-tab" data-t="Operate" role="tab" aria-selected="false">Operate</button></div>
+  <div class="lp-panes rv"><div class="lp-pane on" data-t="Lead" role="tabpanel"><div class="lp-cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20c0-4 4-6 8-6s8 2 8 6M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8"/></svg><h4>People</h4><ul class="chips"><li>Multidisciplinary teams</li><li>Coaching</li><li>Clear ownership</li></ul></div><div class="lp-cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6M18 14l3 3-3 3"/></svg><h4>Vendor governance</h4><ul class="chips"><li>SLA scorecards</li><li>RCA closure</li><li>Escalation matrix</li></ul></div><div class="lp-cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><h4>Executive reporting</h4><ul class="chips"><li>C-level dashboards</li><li>Risk posture</li><li>Decision memos</li></ul></div><div class="lp-cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8a3 3 0 1 0 0-.1M17 8a3 3 0 1 0 0-.1M3 20c0-3 2-5 4-5s4 2 4 5M13 20c0-3 2-5 4-5s4 2 4 5"/></svg><h4>Stakeholders</h4><ul class="chips"><li>Business</li><li>Finance</li><li>Sales</li><li>Fraud and risk</li></ul></div></div><div class="lp-pane" data-t="Transform" role="tabpanel"><div class="lp-cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4zM3 12l9 4 9-4M3 17l9 4 9-4"/></svg><h4>Architecture</h4><ul class="chips"><li>Enterprise architecture</li><li>API-first integration</li><li>BSS/OSS</li></ul></div><div class="lp-cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg><h4>Build in-house</h4><ul class="chips"><li>5 platforms</li><li>AI-assisted engineering</li><li>1–2 week releases</li></ul></div><div class="lp-cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7M21 4v5h-5"/></svg><h4>Agile delivery</h4><ul class="chips"><li>Scrum Master (PSM I)</li><li>Sprints</li><li>Jira</li></ul></div><div class="lp-cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18h11a4 4 0 0 0 0-8 6 6 0 0 0-11.6 1.5A3.5 3.5 0 0 0 7 18z"/></svg><h4>Cloud and DevOps</h4><ul class="chips"><li>Oracle Cloud (OCI)</li><li>Kubernetes</li><li>CI/CD</li></ul></div></div><div class="lp-pane" data-t="Operate" role="tabpanel"><div class="lp-cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/></svg><h4>Observability</h4><ul class="chips"><li>APM and tracing</li><li>Synthetics</li><li>Business KPIs</li></ul></div><div class="lp-cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><h4>ITSM</h4><ul class="chips"><li>ServiceNow</li><li>Incident · problem</li><li>Change · CAB</li></ul></div><div class="lp-cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg><h4>Reliability</h4><ul class="chips"><li>24×7 NOC</li><li>Peak readiness</li><li>Tested rollback</li></ul></div><div class="lp-cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11V8a6 6 0 0 1 12 0v3M5 11h14v10H5z"/></svg><h4>Security and privacy</h4><ul class="chips"><li>PII masking</li><li>Role-based access</li><li>Audit trails</li></ul></div></div></div>
+
+  <h2 class="hh rv">Governance rhythm</h2>
+  <ol class="lp-rhythm rv"><li><span class="lp-dot"></span><span class="mono">Daily</span><b>NOC review</b><small>Open incidents · overnight alerts</small></li><li><span class="lp-dot"></span><span class="mono">Weekly</span><b>Vendor review</b><small>SLA scorecard · RCA tracker</small></li><li><span class="lp-dot"></span><span class="mono">Monthly</span><b>Executive report</b><small>KPIs · risks · decisions</small></li><li><span class="lp-dot"></span><span class="mono">Every release</span><b>Change board</b><small>Approval · rollback · hypercare</small></li><li><span class="lp-dot"></span><span class="mono">Peak seasons</span><b>Readiness</b><small>Ramadan · Hajj · National Day</small></li></ol>
+
+  <div class="lp-two">
+    <div class="rv">
+      <div class="lp-head"><h3>Tools I run on</h3>
+        <div class="lp-filter" role="group" aria-label="Filter tools"><button class="on" data-c="all">All</button><button data-c="obs">Observability</button><button data-c="itsm">ITSM</button><button data-c="cloud">Cloud</button></div></div>
+      <div class="lp-wall"><div class="lp-tool" data-c="obs"><strong>IBM Instana</strong><span>APM · tracing</span></div><div class="lp-tool" data-c="obs"><strong>Datadog</strong><span>Observability</span></div><div class="lp-tool" data-c="obs"><strong>Grafana</strong><span>Dashboards · alerts</span></div><div class="lp-tool" data-c="obs"><strong>Prometheus</strong><span>Metrics</span></div><div class="lp-tool" data-c="obs"><strong>ELK</strong><span>Logs · search</span></div><div class="lp-tool" data-c="obs"><strong>Synthetics</strong><span>Journey probes</span></div><div class="lp-tool" data-c="itsm"><strong>ServiceNow</strong><span>ITSM · incidents</span></div><div class="lp-tool" data-c="itsm"><strong>Jira</strong><span>Agile delivery</span></div><div class="lp-tool" data-c="itsm"><strong>ChatOps</strong><span>Alerts · SMS · mail</span></div><div class="lp-tool" data-c="cloud"><strong>CI/CD</strong><span>GitLab · Jenkins</span></div><div class="lp-tool" data-c="cloud"><strong>Kubernetes</strong><span>Docker · cloud-native</span></div><div class="lp-tool" data-c="cloud"><strong>Oracle Cloud</strong><span>OCI</span></div></div>
+    </div>
+    <div class="rv">
+      <div class="lp-head"><h3>The dashboard I build first</h3><span class="lp-live"><i></i>Illustration · synthetic data</span></div>
+      <div class="lp-dash" id="lpDash">
+        <div class="lp-tile"><span>Activations / hour</span><b data-v="412">412</b><svg viewBox="0 0 100 30" preserveAspectRatio="none"><path/></svg></div>
+        <div class="lp-tile"><span>Payment success</span><b data-v="97.8" data-p="1">97.8%</b><svg viewBox="0 0 100 30" preserveAspectRatio="none"><path/></svg></div>
+        <div class="lp-tile warn"><span>Order fallout</span><b data-v="1.6" data-p="1">1.6%</b><svg viewBox="0 0 100 30" preserveAspectRatio="none"><path/></svg></div>
+        <div class="lp-funnel"><span class="mono">Journey funnel</span>
+          <div><em>Channel</em><i style="--w:100%"></i></div><div><em>Identity</em><i style="--w:86%"></i></div><div><em>Payment</em><i style="--w:74%"></i></div><div><em>Order</em><i style="--w:71%"></i></div><div><em>Active</em><i style="--w:68%"></i></div>
+        </div>
       </div>
     </div>
   </div>
@@ -687,6 +754,151 @@ details.more>summary:focus-visible{outline:2px solid var(--accent);outline-offse
 .allist .st{justify-self:start}
 .jlist .mono{color:var(--signal);margin-left:2px}
 </style>
+<style>
+/* ===== Leadership v2 ===== */
+.lp-kpis,.pf-kpis{margin-top:22px}
+.lp-loop{display:grid;grid-template-columns:minmax(280px,420px) 1fr;gap:36px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px}
+.lp-ring{position:relative;aspect-ratio:1;width:100%;max-width:420px;margin:auto}
+.lp-ring svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.lp-track{fill:none;stroke:var(--line);stroke-width:1.2;stroke-dasharray:1.5 2.2}
+.lp-arc{fill:none;stroke:url(#none);stroke:var(--accent);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:47.75 191.01;transition:stroke-dashoffset .8s cubic-bezier(.2,.7,.2,1);filter:drop-shadow(0 0 4px var(--glow))}
+.lp-core{position:absolute;inset:30%;border-radius:50%;display:grid;place-content:center;text-align:center;background:radial-gradient(circle,var(--soft),transparent 72%)}
+.lp-core b{font:800 26px var(--display);font-stretch:118%;color:var(--ink)}
+.lp-core small{font:500 12px var(--mono);color:var(--accent);margin-top:4px}
+.lp-node{position:absolute;transform:translate(-50%,-23px);display:grid;justify-items:center;gap:6px;background:none;border:0;cursor:pointer;color:var(--muted);font:600 13px var(--body);padding:0;width:96px}
+.lp-node b{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--surface2);border:1px solid var(--line);font:700 14px var(--mono);color:var(--ink);transition:all .3s}
+.lp-node:hover b{border-color:var(--accent);transform:scale(1.06)}
+.lp-node.on{color:var(--ink)}
+.lp-node.on b{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 20%,transparent),0 10px 30px -8px var(--glow)}
+.lp-node:focus-visible b{outline:2px solid var(--signal);outline-offset:3px}
+.lp-steps{position:relative;min-height:250px}
+.lp-step{display:none;animation:lpIn .45s cubic-bezier(.2,.7,.2,1)}
+.lp-step.on{display:block}
+.lp-step h3{font:800 clamp(28px,3.4vw,42px)/1.05 var(--display);font-stretch:115%;margin:8px 0 10px}
+.lp-step>p{font-size:18px;color:var(--muted);margin:0 0 18px;max-width:34ch}
+.lp-watch{display:grid;gap:4px;padding:12px 14px;border-left:3px solid var(--signal);background:var(--surface2);border-radius:0 10px 10px 0;margin-bottom:14px}
+.lp-watch b{font:600 15px var(--body);color:var(--ink)}
+.lp-watch .mono,.lp-step>.mono{color:var(--signal)}
+.lp-prog{height:3px;background:var(--line);border-radius:3px;margin-top:22px;overflow:hidden}
+.lp-prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--signal))}
+@keyframes lpIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.lp-tabs{display:inline-flex;gap:4px;padding:4px;border-radius:12px;background:var(--surface);border:1px solid var(--line);margin-bottom:14px}
+.lp-tab{font:600 14px var(--body);padding:9px 20px;border-radius:9px;border:0;background:transparent;color:var(--muted);cursor:pointer;transition:all .25s}
+.lp-tab:hover{color:var(--ink)}
+.lp-tab.on{background:var(--accent);color:#fff;box-shadow:0 8px 20px -10px var(--glow)}
+:root:not([data-theme="light"]) .lp-tab.on{background:#2563EB}
+.lp-pane{display:none;grid-template-columns:repeat(4,1fr);gap:12px}
+.lp-pane.on{display:grid;animation:lpIn .4s cubic-bezier(.2,.7,.2,1)}
+.lp-cap{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.lp-cap:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 18px 40px -24px var(--glow)}
+.lp-cap svg{width:34px;height:34px;padding:7px;border-radius:10px;background:var(--soft);fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.lp-cap h4{font:700 18px var(--display);margin:12px 0 10px}
+.lp-rhythm{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);position:relative}
+.lp-rhythm::before{content:"";position:absolute;left:10%;right:10%;top:9px;height:2px;background:linear-gradient(90deg,var(--accent),var(--signal));opacity:.5}
+.lp-rhythm li{display:grid;justify-items:center;text-align:center;gap:4px;padding:0 8px;position:relative}
+.lp-dot{width:20px;height:20px;border-radius:50%;background:var(--bg);border:3px solid var(--accent);margin-bottom:8px;box-shadow:0 0 0 5px color-mix(in srgb,var(--accent) 14%,transparent)}
+.lp-rhythm li:nth-child(odd) .lp-dot{border-color:var(--signal)}
+.lp-rhythm .mono{color:var(--accent)}
+.lp-rhythm b{font:700 17px var(--display)}
+.lp-rhythm small{font-size:13px;color:var(--muted);line-height:1.4}
+.lp-two{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;margin-top:44px}
+.lp-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.lp-head h3{font:700 20px var(--display)}
+.lp-filter,.pf-filter{display:flex;flex-wrap:wrap;gap:6px}
+.lp-filter button,.pf-filter button{font:500 12px var(--mono);letter-spacing:.03em;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:8px}
+.lp-filter button:hover,.pf-filter button:hover{border-color:var(--accent);color:var(--ink)}
+.lp-filter button.on,.pf-filter button.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.pf-filter b{font:600 11px var(--mono);padding:1px 7px;border-radius:999px;background:var(--soft);color:var(--accent)}
+.pf-filter button.on b{background:var(--accent);color:#fff}
+.lp-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.lp-tool{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;transition:opacity .3s,transform .3s,border-color .2s}
+.lp-tool:hover{border-color:var(--accent);transform:translateY(-2px)}
+.lp-tool strong{display:block;font:700 15px var(--display)}
+.lp-tool span{font:500 11px var(--mono);text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.lp-tool.dim{opacity:.22;transform:scale(.97)}
+.lp-live{display:inline-flex;align-items:center;gap:8px;font:500 11px var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.lp-live i{width:8px;height:8px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 0 #22C55E;animation:lpPing 1.8s infinite}
+@keyframes lpPing{70%{box-shadow:0 0 0 8px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.lp-dash{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px}
+.lp-tile{background:var(--surface2);border-radius:10px;padding:12px;display:grid;gap:2px}
+.lp-tile span{font:500 11px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.03em}
+.lp-tile b{font:800 24px var(--display);font-variant-numeric:tabular-nums;color:var(--ink)}
+.lp-tile svg{width:100%;height:30px}
+.lp-tile path{fill:none;stroke:var(--accent);stroke-width:1.6;vector-effect:non-scaling-stroke}
+.lp-tile.warn path{stroke:#F59E0B}
+.lp-funnel{grid-column:1/-1;background:var(--surface2);border-radius:10px;padding:12px;display:grid;gap:7px}
+.lp-funnel .mono{color:var(--muted);font-size:11px}
+.lp-funnel div{display:grid;grid-template-columns:72px 1fr;align-items:center;gap:10px}
+.lp-funnel em{font:500 12px var(--body);font-style:normal;color:var(--muted)}
+.lp-funnel i{height:10px;border-radius:6px;width:var(--w);background:linear-gradient(90deg,var(--accent),var(--signal));transform-origin:left;animation:lpBar 1.2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes lpBar{from{transform:scaleX(0)}}
+:root:not([data-theme="light"]) .lp-node.on b,:root:not([data-theme="light"]) .chips li.me,:root:not([data-theme="light"]) .pf-filter button.on b{background:#2563EB;border-color:#2563EB;color:#fff}
+/* ===== Portfolio v2 ===== */
+.pf-filter{margin:6px 0 18px}
+.pf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pf-card{position:relative;display:flex;flex-direction:column;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;cursor:pointer;transition:transform .3s,border-color .3s,box-shadow .3s,opacity .3s;overflow:hidden;isolation:isolate}
+.pf-card::after{content:"";position:absolute;inset:auto -40% -60% auto;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,var(--glow),transparent 70%);opacity:0;transition:opacity .4s;z-index:-1}
+.pf-card:hover,.pf-card:focus-visible{transform:translateY(-5px);border-color:var(--accent);box-shadow:0 24px 50px -30px var(--glow);outline:none}
+.pf-card:hover::after,.pf-card:focus-visible::after{opacity:1}
+.pf-card.big{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto 1fr auto auto;column-gap:22px}
+.pf-card.big>*{grid-column:1}
+.pf-card.big .pf-mock{grid-column:2;grid-row:1/-1;align-self:center}
+.pf-card.hide{display:none}
+.pf-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.pf-top .mono{color:var(--muted);font-size:11px}
+.pf-card h3{font:700 21px/1.15 var(--display);font-stretch:108%}
+.pf-card.big h3{font-size:28px}
+.pf-card>p{margin:0;color:var(--muted);font-size:15px;line-height:1.5;font-weight:400}
+.pf-n{display:flex;align-items:baseline;gap:10px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:auto}
+.pf-n strong{font:800 34px/1 var(--display);font-stretch:115%;color:var(--accent);white-space:nowrap}
+.pf-card.big .pf-n strong{font-size:48px}
+.pf-n span{font-size:13px;color:var(--muted);line-height:1.3}
+.pf-card .chips{margin:0}
+.pf-open{font:600 13px var(--mono);color:var(--accent);display:inline-flex;gap:6px;align-items:center}
+.pf-open i{font-style:normal;transition:transform .25s}
+.pf-card:hover .pf-open i{transform:translateX(5px)}
+.pf-mock{width:100%;height:auto}
+.pf-mock .m-frame{fill:var(--surface2);stroke:var(--line)}
+.pf-mock .m-side{fill:var(--soft)}
+.pf-mock .m-rows rect{fill:var(--bg);stroke:var(--line)}
+.pf-mock .m-line{fill:none;stroke:var(--accent);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:400;stroke-dashoffset:400;animation:pfDraw 2.4s .3s cubic-bezier(.2,.7,.2,1) forwards}
+.pf-mock .m-err circle{fill:#EF4444;animation:pfBlink 1.6s infinite}
+@keyframes pfDraw{to{stroke-dashoffset:0}}
+@keyframes pfBlink{50%{opacity:.25}}
+.st.live{background:color-mix(in srgb,#22C55E 18%,transparent);color:#22C55E}
+.st.gov{background:color-mix(in srgb,var(--signal) 18%,transparent);color:var(--signal)}
+.st.beta{background:color-mix(in srgb,#F59E0B 18%,transparent);color:#D97706}
+.st.pend{border:1px solid #D97706;color:#D97706}
+:root[data-theme="light"] .st.prod,:root[data-theme="light"] .st.live{color:#166534}
+:root:not([data-theme="light"]) #go-mail{background:#2563EB;border-color:#2563EB}
+.pf-note{color:var(--muted);margin-top:16px;font-size:12px}
+.pf-dlg{border:1px solid var(--line);border-radius:18px;padding:0;background:var(--surface);color:var(--ink);width:min(560px,calc(100vw - 24px));max-height:calc(100vh - 40px);box-shadow:0 40px 90px -30px rgba(0,0,0,.6)}
+.pf-dlg::backdrop{background:rgba(5,8,15,.6);backdrop-filter:blur(6px)}
+.pf-dlg[open]{animation:lpIn .3s cubic-bezier(.2,.7,.2,1)}
+.pf-dlg-in{padding:26px;position:relative}
+.pf-x{position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:400 22px/1 var(--body);cursor:pointer;display:grid;place-items:center;transition:all .2s}
+.pf-x:hover{border-color:var(--accent);color:var(--accent);transform:rotate(90deg)}
+.pf-dlg-top{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-right:44px}
+.pf-dlg-top .mono{color:var(--muted);font-size:11px}
+.pf-dlg h3{font:800 28px/1.1 var(--display);font-stretch:112%;margin:12px 0 4px}
+.pf-dlg .pf-more>.mono{color:var(--signal);font-size:12px;margin:0 0 16px}
+.pf-dlg dl{display:grid;gap:0;margin:0 0 16px}
+.pf-dlg dt{font:600 11px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--accent);padding-top:12px;border-top:1px solid var(--line)}
+.pf-dlg dt:first-child{border-top:0;padding-top:0}
+.pf-dlg dd{margin:4px 0 12px;font-size:16px;line-height:1.5}
+.pf-dlg dt:nth-of-type(3)+dd{font-weight:600;color:var(--ink)}
+.pf-link{display:inline-block;margin-top:14px;font:600 13px var(--mono);color:var(--accent);text-decoration:none;padding:9px 14px;border:1px solid var(--accent);border-radius:10px}
+.pf-link:hover{background:var(--accent);color:#fff}
+@media (max-width:1000px){.lp-pane.on{grid-template-columns:repeat(2,1fr)}.lp-two{grid-template-columns:1fr}.pf-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:860px){.lp-loop{grid-template-columns:1fr;padding:20px}.lp-ring{max-width:340px}.lp-steps{min-height:0}
+ .lp-rhythm{grid-template-columns:1fr;gap:14px}.lp-rhythm::before{left:9px;right:auto;top:10px;bottom:10px;width:2px;height:auto;background:linear-gradient(180deg,var(--accent),var(--signal))}
+ .lp-rhythm li{grid-template-columns:20px 110px 1fr;justify-items:start;text-align:left;align-items:center;column-gap:14px;padding:0}
+ .lp-rhythm li .lp-dot{margin:0;grid-row:1/3}.lp-rhythm li small{grid-column:3}.lp-rhythm li b{grid-column:3;grid-row:1}.lp-rhythm li .mono{grid-column:2;grid-row:1/3}
+ .pf-card.big{grid-template-columns:1fr}.pf-card.big .pf-mock{grid-column:1;grid-row:auto;order:-1}}
+@media (max-width:640px){.pf-grid{grid-template-columns:1fr}.pf-card.big{grid-column:auto}.lp-pane.on{grid-template-columns:1fr}.lp-wall{grid-template-columns:repeat(2,1fr)}
+ .lp-dash{grid-template-columns:1fr 1fr}.lp-dash .lp-tile:nth-child(3){grid-column:1/-1}.lp-tabs{display:flex}.lp-tab{flex:1;padding:9px 8px}
+ .lp-node{width:76px;font-size:11px;transform:translate(-50%,-19px)}.lp-node b{width:38px;height:38px;font-size:12px}.lp-core b{font-size:20px}.pf-card.big h3{font-size:24px}}
+</style>
 </main>
 <footer><div class="wrap"><span class="mono">Yosri Abdulwahab Yahmed · Riyadh · Architecture-level descriptions only</span></div></footer>
 
@@ -766,6 +978,32 @@ function build(){const n=g('f-name').value.trim(),o=g('f-org').value.trim(),t=g(
   g('go-mail').href='mailto:contact@yyahmed.com?subject='+e('Via your website'+(o?' ('+o+')':''))+'&body='+e(body);
   g('go-sms').href='sms:+966535713989?&body='+e(body);}
 g('msg').addEventListener('input',build);g('msg').addEventListener('submit',e=>e.preventDefault());
+</script>
+<script>
+// Leadership: operating loop
+(()=>{const ring=document.getElementById('lpRing');if(!ring)return;const nodes=[...ring.querySelectorAll('.lp-node')],steps=[...document.querySelectorAll('.lp-step')],arc=document.getElementById('lpArc'),bar=document.getElementById('lpBar'),cnt=document.getElementById('lpCount');
+ const C=2*Math.PI*38,seg=C/5,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;let i=0,auto=!rm,t0=performance.now();const DUR=4200;
+ function go(k){i=k;nodes.forEach((n,j)=>n.classList.toggle('on',j===k));steps.forEach((s,j)=>s.classList.toggle('on',j===k));arc.style.strokeDashoffset=String(-(seg*k-seg/2));cnt.textContent=String(k+1).padStart(2,'0')+' / 05';t0=performance.now()}
+ nodes.forEach((n,j)=>n.addEventListener('click',()=>{auto=false;bar.style.width='100%';go(j)}));
+ (function tick(t){if(auto&&document.getElementById('leadership').classList.contains('on')){const p=Math.min(1,(t-t0)/DUR);bar.style.width=(p*100)+'%';if(p>=1)go((i+1)%5)}else if(auto){t0=t}requestAnimationFrame(tick)})(t0);go(0)})();
+// Leadership: capability tabs
+(()=>{const tabs=[...document.querySelectorAll('.lp-tab')],panes=[...document.querySelectorAll('.lp-pane')];
+ tabs.forEach(b=>b.addEventListener('click',()=>{tabs.forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b)});panes.forEach(p=>p.classList.toggle('on',p.dataset.t===b.dataset.t))}))})();
+// Leadership: tool filter
+(()=>{const bs=[...document.querySelectorAll('.lp-filter button')],ts=[...document.querySelectorAll('.lp-tool')];
+ bs.forEach(b=>b.addEventListener('click',()=>{bs.forEach(x=>x.classList.toggle('on',x===b));ts.forEach(t=>t.classList.toggle('dim',b.dataset.c!=='all'&&t.dataset.c!==b.dataset.c))}))})();
+// Leadership: synthetic live dashboard
+(()=>{const d=document.getElementById('lpDash');if(!d)return;const tiles=[...d.querySelectorAll('.lp-tile')];const series=tiles.map(()=>Array.from({length:24},(_,k)=>.5+.25*Math.sin(k/3)+Math.random()*.15));
+ function draw(){tiles.forEach((t,j)=>{const s=series[j];const p=s.map((v,k)=>(k?'L':'M')+(k*100/23).toFixed(1)+' '+(30-v*26).toFixed(1)).join(' ');t.querySelector('path').setAttribute('d',p);
+  const b=t.querySelector('b'),base=+b.dataset.v,pr=b.dataset.p?1:0,v=base*(1+(s[23]-.6)*(pr?.01:.08));b.textContent=v.toFixed(pr)+(pr?'%':'')})}
+ draw();if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;setInterval(()=>{if(!document.getElementById('leadership').classList.contains('on'))return;series.forEach(s=>{s.shift();s.push(Math.max(.15,Math.min(.95,s[s.length-1]+(Math.random()-.5)*.18)))});draw()},1600)})();
+// Portfolio: filter + dialog
+(()=>{const grid=document.getElementById('pfGrid');if(!grid)return;const cards=[...grid.querySelectorAll('.pf-card')],bs=[...document.querySelectorAll('.pf-filter button')];
+ bs.forEach(b=>b.addEventListener('click',()=>{bs.forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;cards.forEach(c=>{const ok=f==='all'||c.dataset.s.split(' ').includes(f);c.classList.toggle('hide',!ok);if(ok){c.classList.add('in')}})}));
+ const dlg=document.getElementById('pfDlg'),top=document.getElementById('pfDlgTop'),tt=document.getElementById('pfDlgT'),body=document.getElementById('pfDlgBody');let last=null;
+ function open(c){last=c;top.innerHTML=c.querySelector('.pf-top').innerHTML;tt.textContent=c.querySelector('h3').textContent;const m=c.querySelector('.pf-more').cloneNode(true);m.hidden=false;body.replaceChildren(m);if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','')}
+ cards.forEach(c=>{c.addEventListener('click',e=>{if(e.target.closest('a'))return;open(c)});c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(c)}})});
+ document.getElementById('pfX').addEventListener('click',()=>dlg.close());dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});dlg.addEventListener('close',()=>last&&last.focus())})();
 </script>
 </body>
 </html>
