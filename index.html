@@ -87,6 +87,9 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
 .kpis strong{display:block;font:800 30px/1 var(--display);font-stretch:115%;color:var(--accent);font-variant-numeric:tabular-nums}
 .kpis span{display:block;font-size:13px;color:var(--muted);margin-top:6px;line-height:1.35}
 @media (max-width:960px){.kpis{grid-template-columns:repeat(3,1fr)}}@media (max-width:520px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.orgs{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;padding:4px 2px 30px}
+.orgs b{font:700 18px var(--display);font-stretch:118%;letter-spacing:.02em;color:var(--muted)}
+.orgs b:hover{color:var(--ink)}
 .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .pillars div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;border-left:4px solid var(--accent)}
 .pillars div:nth-child(2){border-left-color:var(--signal)}.pillars div:nth-child(3){border-left-color:var(--ink)}
@@ -148,6 +151,11 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
     <div><strong>60,000+</strong><span>students on university platforms</span></div>
     <div><strong>20+</strong><span>providers on a national learning portal</span></div>
     <div><strong>5</strong><span>operations platforms built in-house</span></div>
+  </div>
+
+  <div class="orgs" aria-label="Organizations">
+    <span class="mono">Organizations</span>
+    <b>Salam</b><b>Ooredoo</b><b>SDAIA</b><b>MCIT</b><b>King Khalid University</b>
   </div>
 
   <div class="pillars">
@@ -286,7 +294,7 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
 </style>
 <section class="view sec" id="career"><div class="wrap">
   <p class="mono">Career</p>
-  <h2>Twenty years, four kinds of platform</h2>
+  <h2>Twenty years, three sectors</h2>
   <p class="intro">Telecom, government, education.</p>
   <div class="tl">
     <div class="job now"><div class="when">2024 to present · Riyadh</div><h3>Head of Digital Operations<span class="tag">Telecom</span></h3><div class="org">Salam</div>
@@ -383,7 +391,7 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
   <div class="loop">
     <div><span class="mono">01</span><b>Instrument</b><p>Trace every customer journey across systems and add synthetic checks on the paths that earn money.</p><span class="t">Instana · Datadog · Prometheus · ELK</span></div>
     <div><span class="mono">02</span><b>Detect</b><p>Alert on business signals first: activations, payment success, order fallout. Infrastructure alerts come second.</p><span class="t">Grafana alerting · anomaly detection</span></div>
-    <div><span class="mono">03</span><b>Respond</b><p>One incident owner, one channel, clear severity levels. Every alert opens a ticket and pages the right team.</p><span class="t">ServiceNow · ChatOps · SMS</span></div>
+    <div><span class="mono">03</span><b>Respond</b><p>One incident owner, one channel, clear severity levels. Each alert maps to a ticket and an owning team.</p><span class="t">ServiceNow · ChatOps · SMS</span></div>
     <div><span class="mono">04</span><b>Learn</b><p>Root cause for every major incident, with the fix tracked to closure and reviewed with the vendor.</p><span class="t">RCA · problem management</span></div>
     <div><span class="mono">05</span><b>Change safely</b><p>Releases go through change approval with a tested rollback and watched closely after go-live.</p><span class="t">CAB · Jira · CI/CD</span></div>
   </div>
