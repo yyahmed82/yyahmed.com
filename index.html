@@ -26,7 +26,7 @@ a{color:var(--accent)}p{margin:0;max-width:65ch}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 .mono{font:500 12px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 :focus-visible{outline:2px solid var(--signal);outline-offset:2px}
-.js .view{display:none}.js .view.on{display:block}
+.js .view{display:none}.js .view.on{display:block}.view{scroll-margin-top:90px}
 html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .layer,.way,.facts div,.edu div,.cert{transition:transform .2s,border-color .2s,box-shadow .2s}
@@ -477,7 +477,7 @@ document.documentElement.classList.add('js');
 // tabs on the hash
 const views=[...document.querySelectorAll('.view')],links=[...document.querySelectorAll('.tabs a')];
 function show(){const id=(location.hash||'#home').slice(1);const v=views.find(x=>x.id===id)||views[0];
-  views.forEach(x=>x.classList.toggle('on',x===v));links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+v.id));window.scrollTo(0,0)}
+  views.forEach(x=>x.classList.toggle('on',x===v));links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+v.id));window.scrollTo(0,0);requestAnimationFrame(()=>window.scrollTo(0,0))}
 addEventListener('hashchange',show);show();
 const mb=document.getElementById('menu'),tb2=document.getElementById('tabs');
 mb.addEventListener('click',()=>{const o=tb2.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'✕':'☰'});
