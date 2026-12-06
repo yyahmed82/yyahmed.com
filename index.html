@@ -150,8 +150,8 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
     <div class="wrap hx-grid">
       <div class="hx-copy">
         <p class="loc"><i></i>Riyadh, Saudi Arabia</p>
-        <p class="hx-name">Yosri Yahmed</p>
-        <h1 class="lto"><span>Lead.</span><span>Transform.</span><span>Operate.</span></h1>
+        <h1 class="hx-name">Yosri Yahmed<span class="hx-role">Digital Transformation &amp; Technology Leader</span></h1>
+        <p class="lto" aria-label="Lead. Transform. Operate."><span>Lead.</span><span>Transform.</span><span>Operate.</span></p>
         <p class="hx-sub">Head of Digital Operations. 20+ years leading digital platforms, telecom BSS/OSS integration and AI-enabled operations across telecom, government and education.</p>
         <ul class="badges" aria-label="Core expertise"><li>Digital Transformation</li><li>AI &amp; Innovation</li><li>Telecom BSS/OSS</li><li>Enterprise Architecture</li><li>Digital Operations</li><li>Technology Governance</li></ul>
         <div class="cta">
@@ -188,7 +188,7 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
     <article class="bt b-yr rv"><p class="mono">Experience</p><strong class="big" data-to="20" data-suf="+">20+</strong><p>years across operators, ministries and a national university.</p></article>
     <article class="bt b-pv rv">
       <svg class="art sm" viewBox="0 0 160 80" aria-hidden="true"><g class="ppl"><circle cx="40" cy="30" r="10"/><circle cx="80" cy="24" r="12"/><circle cx="120" cy="30" r="10"/><path d="M22 66c4-14 32-14 36 0M58 66c6-18 38-18 44 0M102 66c4-14 32-14 36 0"/></g></svg>
-      <p class="mono">02 · Lead</p><h3>People, vendors &amp; governance</h3><p>Lean teams steering managed services: SLAs, ITSM, risk, C-level reporting.</p>
+      <p class="mono">02 · Lead</p><h3>People, vendors &amp; governance</h3><p>Multidisciplinary teams governing strategic managed-service partners: SLAs, ITSM, risk, C-level reporting.</p>
     </article>
     <article class="bt b-ar rv">
       <svg class="art" viewBox="0 0 400 140" aria-hidden="true"><g class="arch"><rect x="20" y="20" width="80" height="34" rx="8"/><rect x="20" y="86" width="80" height="34" rx="8"/><rect x="160" y="53" width="80" height="34" rx="8"/><rect x="300" y="20" width="80" height="34" rx="8"/><rect x="300" y="86" width="80" height="34" rx="8"/><path class="ln" d="M100 37H130V70H160M100 103H130V70M240 70H270V37H300M270 70V103H300"/></g><text x="60" y="42">Channels</text><text x="60" y="108">Partners</text><text x="200" y="75">Gateway</text><text x="340" y="42">BSS</text><text x="340" y="108">Gov · Pay</text></svg>
@@ -257,16 +257,19 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
     </div>
   </div>
 
+  <details class="more"><summary>Read the full journey, step by step</summary><ol class="allist jlist"><li><b>1. Channel</b><span>The customer starts in an app, a website, an online shop, a dealer point of sale or a partner QR code. Every channel should call the same order APIs, so a fix lands everywhere at once.</span><span class="mono">Connects to</span> Mobile apps and self-care, Web and eShop, Dealer and reseller portals, CMS and digital experience platform. <span class="mono">What I watch</span> Journey start rate per channel, Front-end errors and slow pages, Synthetic checks on key pages.</li><li><b>2. Identity</b><span>Before anything is sold, the operator must know who the customer is. In Saudi Arabia that means national digital identity and, for a new line, biometric verification.</span><span class="mono">Connects to</span> Nafath sign-in approval, Absher one-time codes, Semati biometric check, Official record lookups. <span class="mono">What I watch</span> Approval time and drop-off, Timeouts from identity services, Retry and fallback rate.</li><li><b>3. Eligibility</b><span>The system checks what this customer can buy at this address: coverage, available numbers, product rules and any limits on lines per person.</span><span class="mono">Connects to</span> Product catalogue, Fibre and 5G serviceability, Number inventory, Line-limit and credit rules. <span class="mono">What I watch</span> Not-serviceable rate by area, Catalogue errors, Lookup latency.</li><li><b>4. Payment</b><span>The customer pays by card, wallet, bill payment or instalments. The gateway confirms by callback, and that callback must never be lost.</span><span class="mono">Connects to</span> Card and mada gateways, Apple Pay, SADAD, Instalment providers. <span class="mono">What I watch</span> Payment success by method, Callbacks received versus expected, Paid orders with no order record.</li><li><b>5. Order</b><span>The paid order is captured in the business systems and broken into tasks: SIM or eSIM, fibre installation, device delivery.</span><span class="mono">Connects to</span> Order management, CRM, Dealer management, Delivery and field scheduling. <span class="mono">What I watch</span> Order fallout by step, Stuck orders by age, Manual corrections.</li><li><b>6. Activation</b><span>Network-side systems switch the service on: the SIM profile, the broadband port, the plan and its add-ons.</span><span class="mono">Connects to</span> Provisioning, Host network for MVNO, eSIM platform, Fibre work orders. <span class="mono">What I watch</span> Time from payment to active, Activation failures by cause, Peak-hour queue depth.</li><li><b>7. Regulator</b><span>The new subscription is registered with the telecom regulator, so the number appears under the right person.</span><span class="mono">Connects to</span> CST registration services, Arqami number records, Regulatory reports. <span class="mono">What I watch</span> Registration rejections, Mismatch between systems, Reporting deadlines.</li><li><b>8. Invoice</b><span>A tax-compliant invoice is issued, revenue is assured and partners are paid their share.</span><span class="mono">Connects to</span> ZATCA e-invoicing, Revenue assurance, Finance systems, Dealer commissions. <span class="mono">What I watch</span> Invoices cleared versus issued, Reconciliation exceptions, Refund turnaround.</li></ol></details>
+
   <h2 class="hh">The operator stack</h2>
   <div class="map">
-    <div class="layer"><span class="mono">Layer 1</span><h3>Digital experience</h3><ul class="chips"><li class="me">Mobile apps</li><li class="me">Self-care</li><li class="me">eShop and ePurchase</li><li class="me">Dealer and reseller portals</li><li class="me">Partner QR</li><li class="me">DXP and CMS</li></ul></div>
-    <div class="layer"><span class="mono">Layer 2</span><h3>BSS · Business support</h3><ul class="chips"><li class="me">Product catalogue</li><li class="me">Order management</li><li class="me">CRM touchpoints</li><li class="me">Dealer management</li><li class="me">Collections</li><li>Rating and charging</li><li>Billing</li><li>Revenue assurance</li></ul></div>
+    <div class="layer"><span class="mono">Layer 1</span><h3>Digital experience</h3><ul class="chips"><li class="me">Mobile apps</li><li class="me">Self-care</li><li class="me">eShop and ePurchase</li><li class="me">Dealer and reseller portals</li><li class="me">Partner QR</li><li class="me">DXP and CMS</li><li class="me">Omnichannel CX</li></ul></div>
+    <div class="layer"><span class="mono">Layer 2</span><h3>BSS · Business support</h3><ul class="chips"><li class="me">Product catalogue</li><li class="me">Order management</li><li class="me">CRM touchpoints</li><li class="me">Dealer management</li><li class="me">Collections</li><li>Rating and online charging (OCS)</li><li>Billing</li><li>Revenue assurance</li></ul></div>
     <div class="layer"><span class="mono">Layer 3</span><h3>OSS · Operations support</h3><ul class="chips"><li class="me">Service fulfilment tracking</li><li class="me">Serviceability and coverage</li><li class="me">Fault and ticketing</li><li>Provisioning</li><li>Inventory</li><li>Service assurance</li><li>Field workforce</li></ul></div>
-    <div class="layer alt"><span class="mono">Layer 4</span><h3>Integration &amp; data</h3><ul class="chips"><li class="me">REST and SOAP APIs</li><li class="me">API gateway</li><li class="me">Webhooks</li><li class="me">Event streams</li><li class="me">Batch and file exchange</li><li class="me">Legacy service migration</li></ul></div>
-    <div class="layer alt"><span class="mono">Layer 5</span><h3>Network &amp; infrastructure</h3><ul class="chips"><li>MVNO host network</li><li>FTTH / FTTx</li><li>5G fixed wireless</li><li>Cloud and data centre</li></ul></div>
+    <div class="layer alt"><span class="mono">Layer 4</span><h3>Integration &amp; data</h3><ul class="chips"><li class="me">REST and SOAP APIs</li><li class="me">API gateway and management</li><li class="me">Webhooks</li><li class="me">Event streams</li><li class="me">Batch and file exchange</li><li class="me">Legacy service migration</li></ul></div>
+    <div class="layer alt"><span class="mono">Layer 5</span><h3>Network &amp; infrastructure</h3><ul class="chips"><li>MVNO host network</li><li>FTTH / FTTx</li><li>5G fixed wireless</li><li>Cloud and data centre</li><li>Kubernetes and cloud-native</li></ul></div>
     <div class="layer alt"><span class="mono">Layer 6</span><h3>External ecosystem</h3><ul class="chips"><li class="me">Government identity</li><li class="me">Regulator</li><li class="me">Tax authority</li><li class="me">Payment gateways</li><li class="me">Agencies and partners</li></ul></div>
-    <div class="layer alt ai"><span class="mono">Layer 7</span><h3>AI, observability &amp; operations</h3><ul class="chips"><li class="me">24x7 NOC</li><li class="me">APM and tracing</li><li class="me">Synthetic monitoring</li><li class="me">Business KPI dashboards</li><li class="me">Anomaly detection</li><li class="me">ITSM and change control</li><li class="me">Peak readiness</li></ul></div>
+    <div class="layer alt ai"><span class="mono">Layer 7</span><h3>AI, observability &amp; operations</h3><ul class="chips"><li class="me">24x7 NOC</li><li class="me">APM and tracing</li><li class="me">Synthetic monitoring</li><li class="me">Business KPI dashboards</li><li class="me">AIOps anomaly detection</li><li class="me">ITIL-aligned ITSM and change control</li><li class="me">Peak readiness</li></ul></div>
   </div>
+  <div class="xband"><span class="mono">Across every layer</span><b>AI &amp; automation</b><b>Cybersecurity</b><b>Data governance &amp; privacy</b><b>Observability</b><b>Technology governance</b></div>
   <div class="key"><span><i class="me"></i>Owned or governed operationally</span><span><i></i>Owned by other teams, worked alongside</span></div>
 
   <h2 class="hh">Government, regulatory, financial and business integrations</h2>
@@ -328,7 +331,7 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
   <p class="intro">Telecom, government, education.</p>
   <div class="tl">
     <div class="job now"><div class="when">2024 to present · Riyadh</div><h3>Head of Digital Operations<span class="tag">Telecom</span></h3><div class="org">Salam</div>
-      <ul><li>Accountable for every customer-facing digital channel across MVNO and Fixed broadband: apps, websites, online shop, dealer and partner portals.</li><li>Govern multi-vendor delivery with a small internal team: SLAs, root-cause closure, release control.</li><li>Built the monitoring stack that follows a customer journey end to end, with anomaly detection on activations and payments.</li><li>Designed and shipped in-house operations tools, including a live console for sales journeys and a paperless consent workflow.</li><li>Lead readiness for Ramadan, Hajj and National Day traffic peaks.</li></ul></div>
+      <ul><li>Lead operational governance and service reliability across the mobile and fixed digital channels: apps, websites, online shop, dealer and partner portals.</li><li>Lead a multidisciplinary digital operations team and govern strategic managed-service partners: SLAs, root-cause closure, release control.</li><li>Built the monitoring stack that follows a customer journey end to end, with anomaly detection on activations and payments.</li><li>Designed and shipped in-house operations tools, including a live console for sales journeys and a paperless consent workflow.</li><li>Lead readiness for Ramadan, Hajj and National Day traffic peaks.</li></ul></div>
     <div class="job"><div class="when">2022 to 2024 · Riyadh</div><h3>Senior Manager and Lead Architect<span class="tag">Government</span></h3><div class="org">SDAIA, the Saudi Data and AI Authority</div>
       <ul><li>Led architecture and delivery of the SDAIA Academy digital platform on Oracle Cloud.</li><li>Integrated national sign-in through Nafath and connected the learning experience to edX-based course delivery.</li><li>Ran frontend, backend, DevOps and release governance across a mixed internal and vendor team.</li></ul></div>
     <div class="job"><div class="when">2019 to 2022 · Riyadh</div><h3>Digital Platforms Lead<span class="tag">Government</span></h3><div class="org">Ministry of Communications and Information Technology (MCIT)</div>
@@ -370,7 +373,7 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
 <section class="view sec" id="ai"><div class="wrap">
   <p class="mono">AI &amp; Innovation</p>
   <h2>AI as an enabler across lead, transform and operate</h2>
-  <p class="intro">Practical enterprise AI: what runs in production today, and where I am taking it next. Select a node.</p>
+  <p class="intro">Practical enterprise Artificial Intelligence (AI): Generative AI, AIOps and agentic workflows, split into what runs in production today and what is on the roadmap. Select a node.</p>
   <div class="aieco">
     <div class="ai-top"><span>Enterprise AI</span></div>
     <div class="ai-cols">
@@ -378,20 +381,21 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
         <button class="ain" data-k="strategy">AI strategy</button>
         <button class="ain" data-k="gov">AI governance</button></div>
       <div class="ai-col"><p class="mono">Transform</p>
-        <button class="ain" data-k="eng">AI-assisted engineering</button>
-        <button class="ain" data-k="agents">Agents &amp; assistants</button></div>
+        <button class="ain" data-k="eng">GenAI engineering</button>
+        <button class="ain" data-k="agents">Agentic AI</button></div>
       <div class="ai-col"><p class="mono">Operate</p>
-        <button class="ain on" data-k="anomaly">Anomaly detection</button>
-        <button class="ain" data-k="incident">Incident intelligence</button></div>
+        <button class="ain on" data-k="anomaly">AIOps anomalies</button>
+        <button class="ain" data-k="incident">AI-assisted RCA</button></div>
     </div>
     <div class="ai-bot"><span>Business value</span></div>
     <svg class="ai-wires" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M50 9 L17 30 M50 9 L50 30 M50 9 L83 30 M17 78 L50 92 M50 78 L50 92 M83 78 L50 92"/></svg>
   </div>
   <div class="aipanel" id="aipanel" aria-live="polite">
     <span class="st prod" id="ai-st">In production</span>
-    <h3 id="ai-t">Anomaly detection</h3>
-    <p id="ai-d">AI-driven anomaly detection on activation and payment flows, alongside journey monitoring, so revenue-impacting failures surface before customers report them.</p>
+    <h3 id="ai-t">AIOps anomaly detection</h3>
+    <p id="ai-d">AIOps anomaly detection on activation and payment flows, alongside journey monitoring, so revenue-impacting failures surface before customers report them.</p>
   </div>
+  <details class="more"><summary>All six capabilities and their status</summary><ul class="allist"><li><span class="st exp">Roadmap · exploring</span><b>Enterprise AI strategy</b><span>Map Artificial Intelligence (AI) to concrete cost, revenue and risk problems in digital operations, and build the business case and adoption plan before the build.</span></li><li><span class="st del">Delivered</span><b>AI governance</b><span>Responsible AI adoption: PII masking, role-based access and full audit trails built into the in-house platforms, with human approval for anything that touches customers.</span></li><li><span class="st del">Delivered</span><b>Generative AI engineering</b><span>AI-assisted engineering with Generative AI (GenAI) and large language models (LLMs): architect-led delivery of five in-house operations platforms, shipping in one- to two-week releases alongside the operations mandate.</span></li><li><span class="st exp">Roadmap · exploring</span><b>Agentic AI and assistants</b><span>Agentic AI workflows and LLM knowledge assistants that triage alerts, search runbooks and draft vendor tickets, with a human approving every action.</span></li><li><span class="st prod">In production</span><b>AIOps anomaly detection</b><span>AIOps anomaly detection on activation and payment flows, alongside journey monitoring, so revenue-impacting failures surface before customers report them.</span></li><li><span class="st exp">Roadmap · exploring</span><b>AI-assisted root-cause analysis</b><span>Incident intelligence: AI-generated incident summaries, correlation across monitoring tools and root-cause suggestions for faster recovery.</span></li></ul></details>
   <div class="ailegend"><span><i class="prod"></i>In production</span><span><i class="del"></i>Delivered</span><span><i class="exp"></i>Roadmap · exploring</span></div>
   <div class="aiprin">
     <div><h3>Business value first</h3><p>Start from a cost, revenue or risk problem, not from a model.</p></div>
@@ -407,7 +411,7 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
   <p class="intro">Described at architecture level. Nothing here discloses an employer's internal data.</p>
 
   <div class="grp"><h3>Telecom</h3>
-    <div class="proj"><div><h4>Operator digital channels</h4><div class="role">Head of Digital Operations · Salam</div></div><div><p>Run-side ownership of the apps, sites, online shop and dealer portals that carry a telecom operator's digital sales, activations and payments, across mobile and fibre.</p><ul class="chips"><li>Multi-vendor governance</li><li>Release control</li><li>Incident command</li><li>Peak readiness</li></ul></div></div>
+    <div class="proj"><div><h4>Operator digital channels</h4><div class="role">Head of Digital Operations · Salam</div></div><div><p>Operational governance and service reliability for the apps, sites, online shop and dealer portals that carry a telecom operator's digital sales, activations and payments, across mobile and fibre.</p><ul class="chips"><li>Multi-vendor governance</li><li>Release control</li><li>Incident command</li><li>Peak readiness</li></ul></div></div>
     <div class="proj"><div><h4>Sales operations console</h4><div class="role">Conceived, designed and built in-house</div></div><div><p>One role-scoped console across several sales journeys: a live error board, dealer and partner dashboards, a payment-flow map and governed alerting. It replaced chat-group escalation and cut failure diagnosis from hours to minutes.</p><ul class="chips"><li>Next.js and TypeScript</li><li>PostgreSQL</li><li>Role-based access</li><li>PII masking</li><li>AI-assisted delivery</li></ul></div></div>
     <div class="proj"><div><h4>Consent and partner gateways</h4><div class="role">Designed and built in-house</div></div><div><p>A paperless customer-consent workflow with a full audit trail, and a secure gateway that lets outside agencies exchange updates without touching the CRM.</p><ul class="chips"><li>Two-factor sign-in</li><li>Two-level approvals</li><li>Audit log</li><li>Arabic and English</li></ul></div></div>
     <div class="proj"><div><h4>Telecom web and back-end integration</h4><div class="role">Senior Developer and Technical Lead · Ooredoo</div></div><div><p>Enterprise APIs between customer-facing platforms and Oracle systems, and the migration of large operator web properties.</p><ul class="chips"><li>Oracle integration</li><li>API design</li><li>Platform migration</li></ul></div></div>
@@ -663,6 +667,25 @@ footer{border-top:1px solid var(--line);padding:22px 0;margin-top:20px}
 @media (max-width:860px){.ai-cols{grid-template-columns:1fr}.ai-wires{display:none}.aiprin{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.aiprin{grid-template-columns:1fr}}
 </style>
+<style>
+.lto{font-family:var(--display);margin:0}
+.hx-name .hx-role{display:block;margin-top:10px;color:var(--muted);font:600 13px var(--body);letter-spacing:.14em}
+.xband{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 6px;padding:14px 16px;border:1px dashed var(--accent);border-radius:12px;background:linear-gradient(90deg,var(--soft),transparent)}
+.xband .mono{margin-right:6px;color:var(--signal)}
+.xband b{font:600 13px var(--body);padding:6px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink)}
+details.more{margin:16px 0 4px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+details.more>summary{cursor:pointer;list-style:none;padding:13px 18px;font:600 14px var(--body);color:var(--accent);display:flex;align-items:center;gap:10px;border-radius:12px}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::before{content:"+";display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1px solid var(--accent);font:700 14px var(--mono);transition:transform .25s}
+details.more[open]>summary::before{content:"−"}
+details.more>summary:hover{background:var(--soft)}
+details.more>summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.allist{list-style:none;margin:0;padding:4px 18px 16px;display:grid;gap:12px}
+.allist li{font-family:var(--body);display:grid;gap:4px;padding-top:12px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;line-height:1.55}
+.allist li b{color:var(--ink);font:700 15px var(--display)}
+.allist .st{justify-self:start}
+.jlist .mono{color:var(--signal);margin-left:2px}
+</style>
 </main>
 <footer><div class="wrap"><span class="mono">Yosri Abdulwahab Yahmed · Riyadh · Architecture-level descriptions only</span></div></footer>
 
@@ -710,12 +733,12 @@ tb.addEventListener('click',()=>{const dark=root.dataset.theme!=='light';
 
 // AI ecosystem
 (()=>{const D={
- strategy:['exp','AI strategy','Map AI to concrete cost, revenue and risk problems in digital operations, and build the business case before the build.'],
- gov:['del','AI governance','PII masking, role-based access and full audit trails built into the in-house platforms; human approval for anything that touches customers.'],
- eng:['del','AI-assisted engineering','Architect-led, AI-assisted delivery of five in-house operations platforms, shipping in one- to two-week releases alongside the operations mandate.'],
- agents:['exp','Agents & knowledge assistants','Operational runbook assistants and agentic workflows that triage alerts and draft vendor tickets, with a human approving every action.'],
- anomaly:['prod','Anomaly detection','AI-driven anomaly detection on activation and payment flows, alongside journey monitoring, so revenue-impacting failures surface before customers report them.'],
- incident:['exp','Incident intelligence','AI-generated incident summaries, correlation across monitoring tools and root-cause suggestions for faster recovery.']};
+ strategy:['exp','Enterprise AI strategy','Map Artificial Intelligence (AI) to concrete cost, revenue and risk problems in digital operations, and build the business case and adoption plan before the build.'],
+ gov:['del','AI governance','Responsible AI adoption: PII masking, role-based access and full audit trails built into the in-house platforms, with human approval for anything that touches customers.'],
+ eng:['del','Generative AI engineering','AI-assisted engineering with Generative AI (GenAI) and large language models (LLMs): architect-led delivery of five in-house operations platforms, shipping in one- to two-week releases alongside the operations mandate.'],
+ agents:['exp','Agentic AI and assistants','Agentic AI workflows and LLM knowledge assistants that triage alerts, search runbooks and draft vendor tickets, with a human approving every action.'],
+ anomaly:['prod','AIOps anomaly detection','AIOps anomaly detection on activation and payment flows, alongside journey monitoring, so revenue-impacting failures surface before customers report them.'],
+ incident:['exp','AI-assisted root-cause analysis','Incident intelligence: AI-generated incident summaries, correlation across monitoring tools and root-cause suggestions for faster recovery.']};
  const L={prod:'In production',del:'Delivered',exp:'Roadmap · exploring'};const btns=[...document.querySelectorAll('.ain')];
  btns.forEach(b=>b.dataset.s=D[b.dataset.k][0]);
  btns.forEach(b=>b.addEventListener('click',()=>{const d=D[b.dataset.k];btns.forEach(x=>x.classList.toggle('on',x===b));
