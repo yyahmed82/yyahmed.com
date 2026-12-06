@@ -10,17 +10,16 @@
 <meta property="og:url" content="https://yyahmed.com/">
 <meta property="og:type" content="profile">
 <link rel="canonical" href="https://yyahmed.com/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2310262E'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='%2343C7BE' text-anchor='middle'%3EYY%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070B14'/%3E%3Cpath d='M12 16l10 14v18M32 16L22 30M30 16l10 14v18M50 16L40 30' stroke='%234C8DFF' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Ccircle cx='52' cy='48' r='4' fill='%2322D3EE'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 /* Plan: a network schematic. One signal line runs through the page; mono labels like a NOC board; wide Archivo for names of things. */
-:root{--bg:#F1F4F2;--surface:#FFFFFF;--ink:#10262E;--muted:#566A70;--line:#C7D2CF;--accent:#0A7C78;--signal:#B8650F;--soft:#E3ECE9;
+:root{color-scheme:dark;--bg:#070B14;--surface:#0E1524;--surface2:#131D31;--ink:#EEF2F8;--muted:#8D9BB4;--line:#1E2A40;--accent:#4C8DFF;--signal:#22D3EE;--soft:#16213A;--glow:rgba(76,141,255,.35);
 --display:"Archivo","Arial Narrow",Arial,sans-serif;--body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0B191E;--surface:#11252C;--ink:#E3ECEA;--muted:#8DA3A6;--line:#27434C;--accent:#43C7BE;--signal:#F0A04B;--soft:#16313A}}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#0B191E;--surface:#11252C;--ink:#E3ECEA;--muted:#8DA3A6;--line:#27434C;--accent:#43C7BE;--signal:#F0A04B;--soft:#16313A}
+:root[data-theme="light"]{color-scheme:light;--bg:#F4F6FB;--surface:#FFFFFF;--surface2:#EEF2F9;--ink:#0B1220;--muted:#56637D;--line:#DCE2EE;--accent:#2563EB;--signal:#0891B2;--soft:#E7EDF8;--glow:rgba(37,99,235,.22)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--body)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--body);transition:background-color .4s,color .4s}
 h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.1}
 a{color:var(--accent)}p{margin:0;max-width:65ch}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
@@ -41,24 +40,29 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
 .bar{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
 .bar .wrap{display:flex;align-items:center;gap:20px;min-height:58px}
 .brand{font:700 15px var(--display);font-stretch:115%;letter-spacing:.04em;color:var(--ink);text-decoration:none;white-space:nowrap}
-.brand i{font-style:normal;color:var(--accent)}
+.brand{display:inline-flex;align-items:center;gap:10px}
+.yy{width:30px;height:30px;flex:none}.yy path{fill:none;stroke:var(--accent);stroke-width:6;stroke-linecap:round;stroke-linejoin:round}.yy circle{fill:var(--signal)}
+.brand span{font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+@media (min-width:861px) and (max-width:1100px){.brand span{display:none}}
+.tabs{position:relative}.tabs .ind{position:absolute;bottom:2px;height:2px;border-radius:2px;background:var(--accent);transition:left .35s cubic-bezier(.2,.7,.2,1),width .35s;box-shadow:0 0 12px var(--glow)}
+@media (max-width:860px){.tabs .ind{display:none}}
 .tabs{display:flex;gap:4px;overflow-x:auto;min-width:0;margin-left:auto;scrollbar-width:none}
 .tabs a{font:500 13px var(--mono);letter-spacing:.03em;color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:6px;white-space:nowrap;border:1px solid transparent}
 .tabs a:hover{color:var(--ink);border-color:var(--line)}
-.tabs a.on{color:var(--bg);background:var(--ink)}
+.tabs a.on{color:var(--ink);background:transparent}
 .bar{backdrop-filter:blur(10px);background:color-mix(in srgb,var(--bg) 82%,transparent)}
 #theme{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font:500 15px var(--mono)}
 #theme:hover,#menu:hover{border-color:var(--accent);color:var(--accent)}
-.navcv{font:500 13px var(--mono);padding:8px 12px;border-radius:6px;background:var(--accent);color:var(--surface);text-decoration:none;white-space:nowrap}
+.navcv{font:500 13px var(--mono);padding:8px 14px;border-radius:10px;background:var(--accent);color:#fff;box-shadow:0 8px 24px -12px var(--glow);text-decoration:none;white-space:nowrap}
 .navcv:hover{background:var(--ink);color:var(--bg)}
 #menu{display:none;flex:none;width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font:500 18px var(--body)}
-@media (max-width:860px){#menu{display:block}.navcv{margin-left:auto}
+@media (max-width:860px){#menu{display:block}.navcv{margin-left:auto}.brand span{display:none}
 .tabs{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:2px;padding:10px 16px 16px;background:var(--bg);border-bottom:1px solid var(--line);margin:0}
 .tabs.open{display:flex}.tabs a{padding:12px 14px;font-size:15px}.bar .wrap{position:relative;gap:10px}}
 </style>
 <header class="bar"><div class="wrap">
-  <a class="brand" href="#home">YOSRI<i>/</i>YAHMED</a>
-  <nav class="tabs" id="tabs" aria-label="Sections">
+  <a class="brand" href="#home" aria-label="Yosri Yahmed, home"><svg class="yy" viewBox="0 0 64 64" aria-hidden="true"><path d="M12 16l10 14v18M32 16L22 30M30 16l10 14v18M50 16L40 30"/><circle cx="52" cy="48" r="4"/></svg><span>Yosri Yahmed</span></a>
+  <nav class="tabs" id="tabs" aria-label="Sections"><span class="ind" aria-hidden="true"></span>
     <a href="#home" class="on">Home</a>
     <a href="#leadership">Leadership</a>
     <a href="#expertise">Expertise</a>
@@ -72,6 +76,7 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
 </div></header>
 
 <main>
+
 
 <!-- OVERVIEW -->
 <style>
@@ -130,60 +135,74 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
 .facts div{background:var(--surface);padding:18px 20px}
 .facts strong{display:block;font:700 20px var(--display);font-stretch:110%;margin:4px 0}
 </style>
-<section class="view on" id="home"><div class="wrap">
-  <div class="hero">
-    <canvas id="net" aria-hidden="true"></canvas>
-    <p class="mono">Technology &amp; digital leadership · Riyadh, Saudi Arabia</p>
-    <p class="name">Yosri Yahmed</p>
-    <h1>Leading mission-critical digital platforms <span>and the operations behind them</span>.</h1>
-    <p class="lede">Head of Digital Operations. 20+ years across telecom, government and education.</p>
-    <div class="cta">
-      <a class="btn fill" href="#contact">Contact me</a>
-      <a class="btn" href="mailto:contact@yyahmed.com?subject=CV%20request">Request executive CV</a>
-      <a class="btn" href="https://www.linkedin.com/in/yoy" target="_blank" rel="noopener">LinkedIn</a>
+<section class="view on" id="home">
+  <div class="hx" id="hx">
+    <canvas id="orb" aria-hidden="true"></canvas>
+    <div class="wrap hx-grid">
+      <div class="hx-copy">
+        <p class="loc"><i></i>Riyadh, Saudi Arabia</p>
+        <p class="hx-name">Yosri Yahmed</p>
+        <h1 class="lto"><span>Lead.</span><span>Transform.</span><span>Operate.</span></h1>
+        <p class="hx-sub">Head of Digital Operations. Technology leadership where business, architecture and operations meet — across telecom, government and education.</p>
+        <div class="cta">
+          <a class="btn fill" href="#portfolio">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="mailto:contact@yyahmed.com?subject=Executive%20CV%20request">Executive CV</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/yoy" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
     </div>
+    <a class="scroll" href="#kpis" aria-label="Scroll to achievements"><span></span></a>
   </div>
 
-  <div class="kpis">
-    <div><strong>20+</strong><span>years in digital platforms</span></div>
-    <div><strong>3</strong><span>sectors · telecom, government, education</span></div>
-    <div><strong>2</strong><span>telecom domains · mobile and fibre</span></div>
-    <div><strong>60,000+</strong><span>students on university platforms</span></div>
-    <div><strong>20+</strong><span>providers on a national learning portal</span></div>
-    <div><strong>5</strong><span>operations platforms built in-house</span></div>
+  <div class="wrap">
+  <div class="kpis rv" id="kpis">
+    <div><strong data-to="20" data-suf="+">20+</strong><span>years in digital platforms</span></div>
+    <div><strong data-to="3">3</strong><span>sectors · telecom, government, education</span></div>
+    <div><strong data-to="2">2</strong><span>telecom domains · mobile and fibre</span></div>
+    <div><strong data-to="60000" data-suf="+">60,000+</strong><span>students on university platforms</span></div>
+    <div><strong data-to="20" data-suf="+">20+</strong><span>providers on a national learning portal</span></div>
+    <div><strong data-to="5">5</strong><span>operations platforms built in-house</span></div>
   </div>
 
-  <div class="orgs" aria-label="Organizations">
+  <div class="orgs rv" aria-label="Organizations">
     <span class="mono">Organizations</span>
     <b>Salam</b><b>Ooredoo</b><b>SDAIA</b><b>MCIT</b><b>King Khalid University</b>
   </div>
 
-  <div class="pillars">
-    <div><p class="mono">Lead</p><h3>People, vendors, governance</h3><ul class="chips"><li>Multi-vendor squads</li><li>SLAs</li><li>C-level reporting</li><li>Risk</li></ul></div>
-    <div><p class="mono">Transform</p><h3>Platforms and architecture</h3><ul class="chips"><li>National platforms</li><li>Enterprise integration</li><li>Cloud-native</li><li>AI-assisted delivery</li></ul></div>
-    <div><p class="mono">Operate</p><h3>Reliability and continuity</h3><ul class="chips"><li>24x7 NOC</li><li>Observability</li><li>ITSM</li><li>Peak readiness</li></ul></div>
+  <h2 class="hh rv">What I lead</h2>
+  <div class="bento">
+    <article class="bt b-tr rv">
+      <svg class="art" viewBox="0 0 400 160" aria-hidden="true"><g class="net1"><path d="M30 120 C110 120 120 40 200 40 S290 120 370 120"/><path d="M30 40 C110 40 120 120 200 120 S290 40 370 40"/></g><g class="nodes"><circle cx="30" cy="120" r="6"/><circle cx="30" cy="40" r="6"/><circle cx="200" cy="40" r="8"/><circle cx="200" cy="120" r="8"/><circle cx="370" cy="120" r="6"/><circle cx="370" cy="40" r="6"/></g><circle class="mv" r="4"><animateMotion dur="5s" repeatCount="indefinite" path="M30 120 C110 120 120 40 200 40 S290 120 370 120"/></circle><circle class="mv c2" r="4"><animateMotion dur="6.5s" repeatCount="indefinite" path="M30 40 C110 40 120 120 200 120 S290 40 370 40"/></circle></svg>
+      <p class="mono">01 · Transform</p><h3>Digital strategy &amp; transformation</h3><p>Roadmaps, platform modernisation and business alignment — from legacy websites to unified digital experience.</p>
+    </article>
+    <article class="bt b-yr rv"><p class="mono">Experience</p><strong class="big" data-to="20" data-suf="+">20+</strong><p>years across operators, ministries and a national university.</p></article>
+    <article class="bt b-pv rv">
+      <svg class="art sm" viewBox="0 0 160 80" aria-hidden="true"><g class="ppl"><circle cx="40" cy="30" r="10"/><circle cx="80" cy="24" r="12"/><circle cx="120" cy="30" r="10"/><path d="M22 66c4-14 32-14 36 0M58 66c6-18 38-18 44 0M102 66c4-14 32-14 36 0"/></g></svg>
+      <p class="mono">02 · Lead</p><h3>People, vendors &amp; governance</h3><p>Lean teams steering managed services: SLAs, ITSM, risk, C-level reporting.</p>
+    </article>
+    <article class="bt b-ar rv">
+      <svg class="art" viewBox="0 0 400 140" aria-hidden="true"><g class="arch"><rect x="20" y="20" width="80" height="34" rx="8"/><rect x="20" y="86" width="80" height="34" rx="8"/><rect x="160" y="53" width="80" height="34" rx="8"/><rect x="300" y="20" width="80" height="34" rx="8"/><rect x="300" y="86" width="80" height="34" rx="8"/><path class="ln" d="M100 37H130V70H160M100 103H130V70M240 70H270V37H300M270 70V103H300"/></g><text x="60" y="42">Channels</text><text x="60" y="108">Partners</text><text x="200" y="75">Gateway</text><text x="340" y="42">BSS</text><text x="340" y="108">Gov · Pay</text></svg>
+      <p class="mono">03 · Transform</p><h3>Enterprise architecture &amp; integration</h3><p>APIs, gateways and event flows linking channels to BSS/OSS, government identity and payments.</p>
+    </article>
+    <article class="bt b-ob rv">
+      <svg class="art" viewBox="0 0 400 140" aria-hidden="true"><g class="grid"><path d="M0 35H400M0 70H400M0 105H400"/></g><path class="area" d="M0 110 L40 96 L80 102 L120 70 L160 80 L200 52 L240 64 L280 40 L320 58 L360 30 L400 44 L400 140 L0 140Z"/><path class="spark" d="M0 110 L40 96 L80 102 L120 70 L160 80 L200 52 L240 64 L280 40 L320 58 L360 30 L400 44"/><circle class="live" cx="400" cy="44" r="5"/><g class="bars"><rect x="20" y="20" width="44" height="6" rx="3"/><rect x="20" y="20" width="30" height="6" rx="3" class="fill"/></g></svg>
+      <p class="mono">04 · Operate</p><h3>Operations &amp; observability</h3><p>Customer-journey monitoring, 24x7 NOC, incident and change control, peak readiness.</p>
+    </article>
+    <article class="bt b-ai rv">
+      <svg class="art sm" viewBox="0 0 160 90" aria-hidden="true"><g class="ring"><circle cx="80" cy="45" r="14"/><circle cx="80" cy="45" r="26" class="r2"/><circle cx="80" cy="45" r="38" class="r3"/></g></svg>
+      <p class="mono">05 · Innovate</p><h3>AI &amp; in-house tools</h3><p>Anomaly detection and AI-assisted delivery of internal platforms.</p>
+    </article>
   </div>
 
-  <h2 class="hh">What I lead</h2>
-  <div class="caps">
-    <div><b>01</b><h3>Digital strategy &amp; transformation</h3><p>Roadmaps, modernisation, business alignment.</p></div>
-    <div><b>02</b><h3>IT &amp; digital operations</h3><p>Mission-critical channels, service continuity.</p></div>
-    <div><b>03</b><h3>Enterprise architecture</h3><p>Integration, platforms, technology standards.</p></div>
-    <div><b>04</b><h3>Technology governance</h3><p>Change, risk, security, compliance, ITSM.</p></div>
-    <div><b>05</b><h3>People &amp; vendor leadership</h3><p>Lean teams steering managed services.</p></div>
-    <div><b>06</b><h3>Innovation &amp; observability</h3><p>Journey monitoring, automation, in-house tools.</p></div>
-  </div>
-
-  <h2 class="hh">Featured work</h2>
-  <div class="feat">
-    <a href="#portfolio"><span class="mono">Telecom · in-house build</span><h3>Sales operations console</h3><p>Live error board, dealer and payment visibility. Diagnosis from hours to minutes.</p></a>
-    <a href="#portfolio"><span class="mono">Government · MCIT</span><h3>FutureSkills national portal</h3><p>Saudi digital-skills platform with 20+ global providers.</p></a>
-    <a href="#portfolio"><span class="mono">Education · KKU</span><h3>University digital ecosystem</h3><p>Portal, colleges platform, journals and internal systems.</p></a>
+  <h2 class="hh rv">Featured work</h2>
+  <div class="feat2">
+    <a class="fc rv" href="#portfolio"><div class="cv cv-console"><svg viewBox="0 0 320 180" aria-hidden="true"><rect class="p1" x="34" y="30" width="170" height="110" rx="10"/><rect class="p2" x="150" y="62" width="140" height="92" rx="10"/><path class="sp" d="M50 110 L80 96 L110 104 L140 78 L170 86 L190 64"/><g class="bb"><rect x="166" y="118" width="14" height="24" rx="3"/><rect x="186" y="104" width="14" height="38" rx="3"/><rect x="206" y="112" width="14" height="30" rx="3"/><rect x="226" y="92" width="14" height="50" rx="3"/><rect x="246" y="100" width="14" height="42" rx="3"/></g><circle class="dot" cx="190" cy="64" r="5"/></svg></div><span class="mono">Telecom · in-house build</span><h3>Sales operations console</h3><p>Live error board, dealer and payment visibility. Diagnosis from hours to minutes.</p></a>
+    <a class="fc rv" href="#portfolio"><div class="cv cv-sdaia"><svg viewBox="0 0 320 180" aria-hidden="true"><g class="nn"><path d="M60 50L140 40L220 60L270 100M60 50L120 100L220 60M120 100L180 140L270 100M60 130L120 100M60 130L180 140"/><circle cx="60" cy="50" r="7"/><circle cx="140" cy="40" r="6"/><circle cx="220" cy="60" r="9"/><circle cx="270" cy="100" r="6"/><circle cx="120" cy="100" r="10"/><circle cx="180" cy="140" r="7"/><circle cx="60" cy="130" r="6"/></g></svg></div><span class="mono">Government · SDAIA</span><h3>SDAIA Academy</h3><p>National data and AI training platform with Nafath sign-in and edX delivery.</p></a>
+    <a class="fc rv" href="#portfolio"><div class="cv cv-fs"><svg viewBox="0 0 320 180" aria-hidden="true"><g class="hub"><circle cx="160" cy="90" r="22" class="core"/><g class="sp2"><path d="M160 90L60 40M160 90L260 40M160 90L50 110M160 90L270 110M160 90L100 160M160 90L220 160M160 90L160 20"/></g><circle cx="60" cy="40" r="8"/><circle cx="260" cy="40" r="8"/><circle cx="50" cy="110" r="8"/><circle cx="270" cy="110" r="8"/><circle cx="100" cy="160" r="8"/><circle cx="220" cy="160" r="8"/><circle cx="160" cy="20" r="8"/></g></svg></div><span class="mono">Government · MCIT</span><h3>FutureSkills national portal</h3><p>Saudi digital-skills platform connecting 20+ global providers.</p></a>
+    <a class="fc rv" href="#portfolio"><div class="cv cv-kku"><svg viewBox="0 0 320 180" aria-hidden="true"><g class="campus"><rect x="40" y="70" width="50" height="70" rx="6"/><rect x="100" y="40" width="60" height="100" rx="6"/><rect x="170" y="60" width="50" height="80" rx="6"/><rect x="230" y="84" width="50" height="56" rx="6"/><path class="link" d="M65 60C90 20 200 20 255 74"/></g></svg></div><span class="mono">Education · KKU</span><h3>University digital ecosystem</h3><p>Portal, colleges platform, journals and internal systems for 60,000+ students.</p></a>
   </div>
   </div>
-
-
-</div></section>
+</section>
 
 <!-- TELECOM -->
 <style>
@@ -196,7 +215,7 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
 .layer h3{font-size:17px;font-stretch:108%;margin:4px 0 10px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
 .chips li{font:400 13px var(--body);padding:4px 10px;border-radius:999px;background:var(--soft);color:var(--ink)}
-.chips li.me{background:var(--accent);color:var(--surface)}
+.chips li.me{background:var(--accent);color:#fff}
 .key{display:flex;gap:16px;flex-wrap:wrap;margin:16px 0 0}
 .key span{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
 .key i{width:14px;height:14px;border-radius:999px;background:var(--soft);display:inline-block}.key i.me{background:var(--accent)}
@@ -477,6 +496,97 @@ footer{border-top:1px solid var(--line);padding:22px 0;margin-top:20px}
   </div>
 </div></section>
 
+<style>
+.hx{position:relative;overflow:hidden;border-bottom:1px solid var(--line);isolation:isolate}
+.hx::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(600px circle at var(--mx,70%) var(--my,40%),var(--glow),transparent 60%),radial-gradient(900px 500px at 85% 20%,color-mix(in srgb,var(--signal) 10%,transparent),transparent 70%)}
+#orb{position:absolute;right:-6%;top:50%;transform:translateY(-50%);width:min(58vw,720px);height:min(58vw,720px);z-index:-1;opacity:.9}
+.hx-grid{min-height:min(78vh,720px);display:flex;align-items:center;padding-top:56px;padding-bottom:90px}
+.hx-copy{max-width:640px}
+.loc{display:inline-flex;align-items:center;gap:10px;font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:color-mix(in srgb,var(--surface) 70%,transparent)}
+.loc i{width:8px;height:8px;border-radius:50%;background:var(--signal);box-shadow:0 0 0 4px color-mix(in srgb,var(--signal) 25%,transparent);animation:blink 2s ease-in-out infinite}
+@keyframes blink{50%{opacity:.35}}
+.hx-name{font:700 15px var(--display);font-stretch:125%;letter-spacing:.32em;text-transform:uppercase;margin:26px 0 10px;color:var(--ink)}
+.lto{font-size:clamp(52px,8.6vw,112px);font-weight:800;font-stretch:120%;letter-spacing:-.025em;line-height:.98;display:grid}
+.lto span{display:block;animation:lto .9s cubic-bezier(.2,.7,.2,1) both}
+.lto span:nth-child(2){animation-delay:.18s;background:linear-gradient(90deg,var(--accent),var(--signal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lto span:nth-child(3){animation-delay:.36s}
+@keyframes lto{from{opacity:0;transform:translateY(28px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+.hx-sub{font-size:19px;color:var(--muted);margin-top:22px;max-width:52ch}
+.hx .cta{margin-top:30px}
+.btn{border-radius:10px;transition:transform .2s,background-color .2s,border-color .2s,color .2s,box-shadow .2s}
+.btn.fill{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:0 10px 30px -12px var(--glow)}
+.btn.fill:hover{transform:translateY(-2px);background:var(--accent);color:#fff;box-shadow:0 16px 36px -12px var(--glow)}
+.btn{border-color:var(--line);color:var(--ink);background:color-mix(in srgb,var(--surface) 70%,transparent)}
+.btn:hover{border-color:var(--accent);color:var(--ink);transform:translateY(-2px)}
+.btn.ghost{background:transparent;border-color:transparent;text-decoration:underline;text-underline-offset:4px}
+.scroll{position:absolute;left:50%;bottom:22px;width:24px;height:38px;border:1.5px solid var(--muted);border-radius:14px;transform:translateX(-50%)}
+.scroll span{position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--ink);animation:wheel 1.8s ease-in-out infinite}
+@keyframes wheel{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+@media (max-width:860px){#orb{right:-30%;top:22%;width:110vw;height:110vw;opacity:.45}.hx-grid{min-height:auto;padding-top:44px}.scroll{display:none}}
+.kpis{margin-top:48px;border-radius:16px;background:var(--line)}
+.kpis div{background:var(--surface)}
+.kpis strong{color:var(--ink);font-size:34px}
+.kpis div:hover strong{color:var(--accent)}
+.orgs{padding:18px 2px 0}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.bt{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--surface2),var(--surface));border:1px solid var(--line);border-radius:18px;padding:22px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.bt:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--accent) 55%,var(--line));box-shadow:0 20px 50px -26px var(--glow)}
+.bt h3{font-size:20px;font-stretch:110%;margin:6px 0 6px}.bt p:not(.mono){font-size:14.5px;color:var(--muted)}
+.b-tr{grid-column:span 4}.b-yr{grid-column:span 2}.b-pv{grid-column:span 2}.b-ar{grid-column:span 4}.b-ob{grid-column:span 4}.b-ai{grid-column:span 2}
+.b-yr{display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(circle at 80% 0%,color-mix(in srgb,var(--accent) 30%,transparent),transparent 60%),linear-gradient(160deg,var(--surface2),var(--surface))}
+.big{font:800 clamp(64px,8vw,104px)/1 var(--display);font-stretch:120%;color:var(--ink);font-variant-numeric:tabular-nums;margin:8px 0}
+.art{display:block;width:100%;height:auto;margin-bottom:14px}.art.sm{max-width:180px}
+.art path,.art rect,.art circle{fill:none;stroke:var(--accent);stroke-width:2}
+.net1 path{stroke:var(--line);stroke-width:2;stroke-dasharray:6 8;animation:dash 3s linear infinite}
+.nodes circle{fill:var(--surface);stroke:var(--accent)}
+.mv{fill:var(--signal)!important;stroke:none!important;filter:drop-shadow(0 0 6px var(--signal))}.mv.c2{fill:var(--accent)!important}
+@keyframes dash{to{stroke-dashoffset:-56}}
+.ppl circle,.ppl path{stroke:var(--accent)}.ppl circle:nth-child(2){stroke:var(--signal)}
+.arch rect{fill:color-mix(in srgb,var(--accent) 8%,transparent);stroke:var(--line)}
+.arch .ln{stroke:var(--accent);stroke-dasharray:5 6;animation:dash 2.4s linear infinite}
+.art text{fill:var(--muted);font:500 11px var(--mono);text-anchor:middle}
+.b-ar:hover .arch rect{stroke:var(--accent)}
+.grid path{stroke:var(--line);stroke-width:1}
+.area{fill:color-mix(in srgb,var(--accent) 16%,transparent)!important;stroke:none!important}
+.spark{stroke-width:2.5!important;stroke-dasharray:600;stroke-dashoffset:600;animation:draw 3.2s ease-out infinite alternate}
+@keyframes draw{to{stroke-dashoffset:0}}
+.live{fill:var(--signal)!important;stroke:none!important;animation:blink 1.4s infinite}
+.bars rect{fill:var(--line)!important;stroke:none!important}.bars .fill{fill:var(--signal)!important;animation:fillw 3s ease-in-out infinite alternate}
+@keyframes fillw{from{width:10px}to{width:44px}}
+.ring circle{stroke:var(--accent);transform-origin:80px 45px;animation:pulse 2.6s ease-out infinite}
+.ring .r2{animation-delay:.5s;stroke:var(--signal)}.ring .r3{animation-delay:1s;opacity:.5}
+@keyframes pulse{0%{transform:scale(.8);opacity:1}100%{transform:scale(1.15);opacity:0}}
+@media (max-width:900px){.bento{grid-template-columns:1fr 1fr}.bento .bt{grid-column:span 2}.b-yr,.b-pv,.b-ai{grid-column:span 1!important}}
+@media (max-width:520px){.bento .bt,.b-yr,.b-pv,.b-ai{grid-column:span 2!important}}
+.feat2{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:80px}
+.fc{display:block;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
+.fc>.mono,.fc>h3,.fc>p{padding:0 18px}.fc>.mono{display:block;padding-top:16px}.fc h3{font-size:18px;font-stretch:108%;margin:6px 0}.fc p{font-size:14px;color:var(--muted);padding-bottom:18px}
+.fc:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--accent) 55%,var(--line));box-shadow:0 20px 50px -26px var(--glow)}
+.cv{aspect-ratio:16/9;background:radial-gradient(circle at 30% 20%,color-mix(in srgb,var(--accent) 22%,transparent),transparent 60%),linear-gradient(160deg,var(--surface2),var(--bg));border-bottom:1px solid var(--line);overflow:hidden}
+.cv svg{width:100%;height:100%;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.fc:hover .cv svg{transform:scale(1.07)}
+.cv path,.cv rect,.cv circle{fill:none;stroke:var(--accent);stroke-width:2}
+.cv-console .p1,.cv-console .p2{fill:color-mix(in srgb,var(--surface) 80%,transparent);stroke:var(--line)}
+.cv-console .sp{stroke:var(--signal);stroke-width:3;stroke-dasharray:300;stroke-dashoffset:300;animation:draw 3s ease-out infinite alternate}
+.cv-console .bb rect{fill:color-mix(in srgb,var(--accent) 45%,transparent);stroke:none}
+.cv-console .dot{fill:var(--signal);stroke:none;animation:blink 1.2s infinite}
+.cv-sdaia .nn path{stroke:var(--line);stroke-dasharray:4 6;animation:dash 4s linear infinite}.cv-sdaia .nn circle{fill:var(--surface)}
+.cv-sdaia .nn circle:nth-of-type(3),.cv-sdaia .nn circle:nth-of-type(5){fill:color-mix(in srgb,var(--signal) 40%,transparent);stroke:var(--signal)}
+.cv-fs .sp2 path{stroke:var(--line);stroke-dasharray:3 6;animation:dash 2.5s linear infinite reverse}.cv-fs .hub circle{fill:var(--surface)}.cv-fs .core{fill:color-mix(in srgb,var(--accent) 35%,transparent)!important}
+.cv-kku .campus rect{fill:color-mix(in srgb,var(--accent) 10%,transparent);stroke:var(--line)}.cv-kku .campus rect:nth-child(2){stroke:var(--accent)}
+.cv-kku .link{stroke:var(--signal);stroke-dasharray:6 8;animation:dash 3s linear infinite}
+@media (max-width:1000px){.feat2{grid-template-columns:1fr 1fr}}@media (max-width:560px){.feat2{grid-template-columns:1fr}}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.stops.paused .pulse{animation-play-state:paused}
+.stops::after{content:"";position:absolute;left:6.25%;right:6.25%;top:13px;height:2px;background:linear-gradient(90deg,transparent,var(--accent),transparent);background-size:30% 100%;background-repeat:no-repeat;animation:flow 3s linear infinite;opacity:.8}
+@keyframes flow{from{background-position:-30% 0}to{background-position:130% 0}}
+@media (max-width:760px){.stops::after{display:none}}
+.tl::before{background:linear-gradient(var(--accent) var(--p,0%),var(--line) var(--p,0%))}
+.layer,.cert,.way,.itable,.route,.loop,.board{border-radius:16px}
+.sec>.wrap>h2{letter-spacing:-.02em}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}}
+</style>
 </main>
 <footer><div class="wrap"><span class="mono">Yosri Abdulwahab Yahmed · Riyadh · Architecture-level descriptions only</span></div></footer>
 
@@ -493,16 +603,34 @@ tb2.addEventListener('click',e=>{if(e.target.closest('a')){tb2.classList.remove(
 // theme
 const root=document.documentElement,tb=document.getElementById('theme');
 try{const t=localStorage.getItem('theme');if(t)root.dataset.theme=t}catch(e){}
-tb.addEventListener('click',()=>{const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+tb.addEventListener('click',()=>{const dark=root.dataset.theme!=='light';
   root.dataset.theme=dark?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}});
-// hero network
-(()=>{const c=document.getElementById('net');if(!c||matchMedia('(prefers-reduced-motion:reduce)').matches)return;const x=c.getContext('2d');let w,h,P=[];
-  function size(){w=c.width=c.offsetWidth;h=c.height=c.offsetHeight;P=Array.from({length:Math.min(46,Math.floor(w/26))},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25}))}
-  size();addEventListener('resize',size);
-  (function f(){x.clearRect(0,0,w,h);const col=getComputedStyle(root).getPropertyValue('--accent').trim();x.fillStyle=x.strokeStyle=col;
-    P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;x.globalAlpha=.5;x.beginPath();x.arc(p.x,p.y,1.6,0,7);x.fill()});
-    for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const d=Math.hypot(P[i].x-P[j].x,P[i].y-P[j].y);if(d<130){x.globalAlpha=(1-d/130)*.22;x.beginPath();x.moveTo(P[i].x,P[i].y);x.lineTo(P[j].x,P[j].y);x.stroke()}}
-    requestAnimationFrame(f)})()})();
+
+// orb: rotating point sphere
+(()=>{const c=document.getElementById('orb');if(!c)return;const x=c.getContext('2d');const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  let W,H,R,dpr=Math.min(devicePixelRatio||1,2);const N=320,P=[];const g=Math.PI*(3-Math.sqrt(5));
+  for(let i=0;i<N;i++){const y=1-(i/(N-1))*2,r=Math.sqrt(1-y*y),t=g*i;P.push([Math.cos(t)*r,y,Math.sin(t)*r])}
+  function size(){const b=c.getBoundingClientRect();W=b.width;H=b.height;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);R=Math.min(W,H)*.38}
+  size();addEventListener('resize',size);let a=0,tilt=.35,mx=0,my=0;
+  document.getElementById('hx').addEventListener('pointermove',e=>{const b=e.currentTarget.getBoundingClientRect();mx=(e.clientX-b.left)/b.width-.5;my=(e.clientY-b.top)/b.height-.5;e.currentTarget.style.setProperty('--mx',(e.clientX-b.left)+'px');e.currentTarget.style.setProperty('--my',(e.clientY-b.top)+'px')});
+  function frame(){const cs=getComputedStyle(root),ac=cs.getPropertyValue('--accent').trim(),sg=cs.getPropertyValue('--signal').trim();x.clearRect(0,0,W,H);
+    const ay=a+mx*.6,ax=tilt+my*.4,ca=Math.cos(ay),sa=Math.sin(ay),cb=Math.cos(ax),sb=Math.sin(ax),Q=[];
+    for(const p of P){let X=p[0]*ca-p[2]*sa,Z=p[0]*sa+p[2]*ca,Y=p[1]*cb-Z*sb;Z=p[1]*sb+Z*cb;Q.push([W/2+X*R,H/2+Y*R,Z])}
+    x.lineWidth=.6;x.strokeStyle=ac;for(let i=0;i<N;i+=2){for(let j=i+1;j<Math.min(N,i+14);j++){const d=Math.hypot(Q[i][0]-Q[j][0],Q[i][1]-Q[j][1]);if(d<R*.22&&Q[i][2]>-.2){x.globalAlpha=(1-d/(R*.22))*.25*(Q[i][2]+1)/2;x.beginPath();x.moveTo(Q[i][0],Q[i][1]);x.lineTo(Q[j][0],Q[j][1]);x.stroke()}}}
+    Q.forEach((q,i)=>{const f=(q[2]+1)/2;x.globalAlpha=.15+f*.8;x.fillStyle=i%23===0?sg:ac;x.beginPath();x.arc(q[0],q[1],(i%23===0?2.6:1.3)*(.6+f*.7),0,7);x.fill()});
+    x.globalAlpha=1;a+=.0022;if(!rm)requestAnimationFrame(frame)}
+  frame()})();
+// reveal on scroll + counters
+(()=>{const els=[...document.querySelectorAll('.rv')];const fmt=n=>n.toLocaleString('en-US');
+  const count=el=>{const to=+el.dataset.to,suf=el.dataset.suf||'';if(matchMedia('(prefers-reduced-motion:reduce)').matches){el.textContent=fmt(to)+suf;return}
+    const t0=performance.now(),d=1400;(function f(t){const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);el.textContent=fmt(Math.round(to*e))+suf;if(k<1)requestAnimationFrame(f)})(t0)};
+  const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');en.target.querySelectorAll('[data-to]').forEach(count);if(en.target.dataset.to)count(en.target);io.unobserve(en.target)}}),{threshold:.15});
+  els.forEach(e=>io.observe(e));setTimeout(()=>els.forEach(e=>e.classList.add('in')),4000)})();
+// nav indicator
+(()=>{const nav=document.getElementById('tabs'),ind=nav.querySelector('.ind');function move(){const a=nav.querySelector('a.on');if(!a)return;ind.style.left=a.offsetLeft+10+'px';ind.style.width=(a.offsetWidth-20)+'px'}
+  addEventListener('hashchange',()=>setTimeout(move,10));addEventListener('resize',move);document.fonts&&document.fonts.ready.then(move);setTimeout(move,50)})();
+// career progress line
+(()=>{const tl=document.querySelector('.tl');if(!tl)return;function u(){const b=tl.getBoundingClientRect(),v=innerHeight*.6;const p=Math.max(0,Math.min(100,(v-b.top)/b.height*100));tl.style.setProperty('--p',p+'%')}addEventListener('scroll',u,{passive:true});addEventListener('hashchange',()=>setTimeout(u,50));u()})();
 // journey
 const S=[
 ["Channel","The customer starts in an app, a website, an online shop, a dealer point of sale or a partner QR code. Every channel should call the same order APIs, so a fix lands everywhere at once.",["Mobile apps and self-care","Web and eShop","Dealer and reseller portals","CMS and digital experience platform"],["Journey start rate per channel","Front-end errors and slow pages","Synthetic checks on key pages"]],
@@ -515,7 +643,7 @@ const S=[
 ["Invoice","A tax-compliant invoice is issued, revenue is assured and partners are paid their share.",["ZATCA e-invoicing","Revenue assurance","Finance systems","Dealer commissions"],["Invoices cleared versus issued","Reconciliation exceptions","Refund turnaround"]]];
 const li=a=>a.map(x=>'<li>'+x+'</li>').join('');
 document.getElementById('stops').addEventListener('click',e=>{const b=e.target.closest('.stop');if(!b)return;const s=S[+b.dataset.i];
-  document.querySelectorAll('.stop').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.stop').forEach(x=>x.classList.toggle('on',x===b));document.getElementById('stops').classList.add('paused');
   document.getElementById('si-t').textContent=s[0];document.getElementById('si-d').textContent=s[1];
   document.getElementById('si-c').innerHTML=li(s[2]);document.getElementById('si-w').innerHTML=li(s[3])});
 // contact links
