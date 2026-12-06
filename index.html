@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yosri Yahmed · Head of Digital Operations</title>
-<meta name="description" content="Yosri Yahmed — Head of Digital Operations, telecom digital channels, BSS/OSS integration, observability and multi-vendor delivery. Riyadh, Saudi Arabia.">
-<meta property="og:title" content="Yosri Yahmed · Head of Digital Operations">
+<title>Yosri Yahmed | Digital Operations & Technology Leader</title>
+<meta name="description" content="Yosri Yahmed — technology and digital operations leader with 20+ years across telecommunications, government and enterprise digital platforms in Saudi Arabia.">
+<meta property="og:title" content="Yosri Yahmed | Digital Operations & Technology Leader">
 <meta property="og:description" content="Telecom digital channels, government and payment integrations, observability. Salam, Ooredoo, SDAIA, MCIT, King Khalid University.">
 <meta property="og:url" content="https://yyahmed.com/">
 <meta property="og:type" content="profile">
@@ -33,6 +33,7 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
 .layer:hover,.way:hover,.edu div:hover,.cert:hover{transform:translateY(-3px);box-shadow:0 10px 24px -14px color-mix(in srgb,var(--accent) 60%,transparent)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","name":"Yosri Abdulwahab Yahmed","jobTitle":"Head of Digital Operations","url":"https://yyahmed.com/","email":"mailto:contact@yyahmed.com","address":{"@type":"PostalAddress","addressLocality":"Riyadh","addressCountry":"SA"},"sameAs":["https://www.linkedin.com/in/yoy","https://www.credly.com/users/yosri-yahmed"],"knowsAbout":["Digital Operations","Telecom BSS/OSS","Digital Transformation","IT Service Management","Observability","Multi-vendor governance","Enterprise Architecture"],"knowsLanguage":["ar","fr","en"]}}</script>
 </head>
 <body>
 
@@ -47,19 +48,26 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
 .tabs a.on{color:var(--bg);background:var(--ink)}
 .bar{backdrop-filter:blur(10px);background:color-mix(in srgb,var(--bg) 82%,transparent)}
 #theme{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font:500 15px var(--mono)}
-#theme:hover{border-color:var(--accent);color:var(--accent)}
+#theme:hover,#menu:hover{border-color:var(--accent);color:var(--accent)}
+.navcv{font:500 13px var(--mono);padding:8px 12px;border-radius:6px;background:var(--accent);color:var(--surface);text-decoration:none;white-space:nowrap}
+.navcv:hover{background:var(--ink);color:var(--bg)}
+#menu{display:none;flex:none;width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font:500 18px var(--body)}
+@media (max-width:860px){#menu{display:block}.navcv{margin-left:auto}
+.tabs{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:2px;padding:10px 16px 16px;background:var(--bg);border-bottom:1px solid var(--line);margin:0}
+.tabs.open{display:flex}.tabs a{padding:12px 14px;font-size:15px}.bar .wrap{position:relative;gap:10px}}
 </style>
 <header class="bar"><div class="wrap">
-  <a class="brand" href="#overview">YOSRI<i>/</i>YAHMED</a>
-  <nav class="tabs" aria-label="Sections">
-    <a href="#overview" class="on">Overview</a>
-    <a href="#telecom">Telecom</a>
-    <a href="#integrations">Integrations</a>
-    <a href="#experience">Experience</a>
-    <a href="#projects">Projects</a>
-    <a href="#operations">Operations</a>
+  <a class="brand" href="#home">YOSRI<i>/</i>YAHMED</a>
+  <nav class="tabs" id="tabs" aria-label="Sections">
+    <a href="#home" class="on">Home</a>
+    <a href="#leadership">Leadership</a>
+    <a href="#expertise">Expertise</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#career">Career</a>
     <a href="#contact">Contact</a>
   </nav>
+  <a class="navcv" href="mailto:contact@yyahmed.com?subject=CV%20request">Request CV</a>
+  <button id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="tabs">☰</button>
   <button id="theme" type="button" aria-label="Switch between light and dark" title="Light / dark">◐</button>
 </div></header>
 
@@ -73,12 +81,34 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
 .hero h1{font-size:clamp(38px,7vw,84px);font-weight:800;font-stretch:118%;letter-spacing:-.02em}
 .hero h1 span{color:var(--accent)}
 .hero .lede{font-size:19px;margin-top:20px;color:var(--ink)}
+.name{font:800 clamp(18px,2.4vw,24px) var(--display);font-stretch:125%;letter-spacing:.14em;text-transform:uppercase;margin:10px 0 8px;color:var(--ink)}
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:30px 0}
+.kpis div{background:var(--surface);padding:18px 16px}
+.kpis strong{display:block;font:800 30px/1 var(--display);font-stretch:115%;color:var(--accent);font-variant-numeric:tabular-nums}
+.kpis span{display:block;font-size:13px;color:var(--muted);margin-top:6px;line-height:1.35}
+@media (max-width:960px){.kpis{grid-template-columns:repeat(3,1fr)}}@media (max-width:520px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pillars div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;border-left:4px solid var(--accent)}
+.pillars div:nth-child(2){border-left-color:var(--signal)}.pillars div:nth-child(3){border-left-color:var(--ink)}
+.pillars h3{font-size:18px;font-stretch:108%;margin:4px 0 10px}
+@media (max-width:760px){.pillars{grid-template-columns:1fr}}
+.hh,.sec>.wrap>h2.hh{font-size:clamp(24px,3.4vw,34px);font-weight:800;font-stretch:112%;margin:46px 0 16px}
+.caps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.caps div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;transition:transform .2s,border-color .2s}
+.caps div:hover{transform:translateY(-3px);border-color:var(--accent)}
+.caps b{font:500 12px var(--mono);color:var(--signal)}.caps h3{font-size:17px;font-stretch:106%;margin:6px 0 4px}.caps p{font-size:14px;color:var(--muted)}
+@media (max-width:860px){.caps{grid-template-columns:1fr 1fr}}@media (max-width:520px){.caps{grid-template-columns:1fr}}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:64px}
+.feat a{display:block;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;border-top:3px solid var(--accent);transition:transform .2s,box-shadow .2s}
+.feat a:hover{transform:translateY(-3px);box-shadow:0 12px 26px -16px color-mix(in srgb,var(--accent) 70%,transparent)}
+.feat h3{font-size:19px;font-stretch:110%;margin:6px 0}.feat p{font-size:14px;color:var(--muted)}
+@media (max-width:860px){.feat{grid-template-columns:1fr}}
 .hero .who{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 .btn{font:500 14px var(--mono);padding:11px 18px;border-radius:6px;text-decoration:none;border:1px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer}
 .btn.fill{background:var(--ink);color:var(--bg)}
 .btn:hover{border-color:var(--accent);color:var(--accent)}.btn.fill:hover{background:var(--accent);color:var(--bg)}
-.route{margin:34px 0 0;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:22px}
+.route{margin:0;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:22px}
 .route-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline;margin-bottom:18px}
 .route-head h2{font-size:22px;font-stretch:110%}
 .stops{position:relative;display:grid;grid-template-columns:repeat(8,1fr);gap:0}
@@ -93,32 +123,83 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
 .stopinfo h3{font-size:18px;margin-bottom:6px}
 .stopinfo ul{margin:6px 0 0;padding-left:18px}.stopinfo li{margin:2px 0}
 @media (max-width:760px){.stops{grid-template-columns:repeat(4,1fr);row-gap:16px}.stops::before,.pulse{display:none}.stopinfo{grid-template-columns:1fr}}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:28px 0 64px}
+.facts-old{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:28px 0 64px}
 .facts div{background:var(--surface);padding:18px 20px}
 .facts strong{display:block;font:700 20px var(--display);font-stretch:110%;margin:4px 0}
 </style>
-<section class="view on" id="overview"><div class="wrap">
+<section class="view on" id="home"><div class="wrap">
   <div class="hero">
     <canvas id="net" aria-hidden="true"></canvas>
-    <p class="mono">Head of Digital Operations · Riyadh, Saudi Arabia</p>
-    <h1>I keep telecom digital channels <span>selling, activating and paying</span>.</h1>
-    <p class="lede">20 years. Operators, government, university. Channels, BSS and OSS, integrations, observability.</p>
-    <div class="who">
-      <span class="mono">Telecom · Salam, Ooredoo</span>
-      <span class="mono">Government · SDAIA, MCIT</span>
-      <span class="mono">Education · King Khalid University</span>
-      <span class="mono">Arabic · French · English</span>
-    </div>
+    <p class="mono">Technology &amp; digital leadership · Riyadh, Saudi Arabia</p>
+    <p class="name">Yosri Yahmed</p>
+    <h1>Leading mission-critical digital platforms <span>and the operations behind them</span>.</h1>
+    <p class="lede">Head of Digital Operations. 20+ years across telecom, government and education.</p>
     <div class="cta">
-      <a class="btn fill" href="#contact">Get in touch</a>
+      <a class="btn fill" href="#contact">Contact me</a>
+      <a class="btn" href="mailto:contact@yyahmed.com?subject=CV%20request">Request executive CV</a>
       <a class="btn" href="https://www.linkedin.com/in/yoy" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn" href="#experience">See the timeline</a>
     </div>
   </div>
 
+  <div class="kpis">
+    <div><strong>20+</strong><span>years in digital platforms</span></div>
+    <div><strong>3</strong><span>sectors · telecom, government, education</span></div>
+    <div><strong>2</strong><span>telecom domains · mobile and fibre</span></div>
+    <div><strong>60,000+</strong><span>students on university platforms</span></div>
+    <div><strong>20+</strong><span>providers on a national learning portal</span></div>
+    <div><strong>5</strong><span>operations platforms built in-house</span></div>
+  </div>
+
+  <div class="pillars">
+    <div><p class="mono">Lead</p><h3>People, vendors, governance</h3><ul class="chips"><li>Multi-vendor squads</li><li>SLAs</li><li>C-level reporting</li><li>Risk</li></ul></div>
+    <div><p class="mono">Transform</p><h3>Platforms and architecture</h3><ul class="chips"><li>National platforms</li><li>Enterprise integration</li><li>Cloud-native</li><li>AI-assisted delivery</li></ul></div>
+    <div><p class="mono">Operate</p><h3>Reliability and continuity</h3><ul class="chips"><li>24x7 NOC</li><li>Observability</li><li>ITSM</li><li>Peak readiness</li></ul></div>
+  </div>
+
+  <h2 class="hh">What I lead</h2>
+  <div class="caps">
+    <div><b>01</b><h3>Digital strategy &amp; transformation</h3><p>Roadmaps, modernisation, business alignment.</p></div>
+    <div><b>02</b><h3>IT &amp; digital operations</h3><p>Mission-critical channels, service continuity.</p></div>
+    <div><b>03</b><h3>Enterprise architecture</h3><p>Integration, platforms, technology standards.</p></div>
+    <div><b>04</b><h3>Technology governance</h3><p>Change, risk, security, compliance, ITSM.</p></div>
+    <div><b>05</b><h3>People &amp; vendor leadership</h3><p>Lean teams steering managed services.</p></div>
+    <div><b>06</b><h3>Innovation &amp; observability</h3><p>Journey monitoring, automation, in-house tools.</p></div>
+  </div>
+
+  <h2 class="hh">Featured work</h2>
+  <div class="feat">
+    <a href="#portfolio"><span class="mono">Telecom · in-house build</span><h3>Sales operations console</h3><p>Live error board, dealer and payment visibility. Diagnosis from hours to minutes.</p></a>
+    <a href="#portfolio"><span class="mono">Government · MCIT</span><h3>FutureSkills national portal</h3><p>Saudi digital-skills platform with 20+ global providers.</p></a>
+    <a href="#portfolio"><span class="mono">Education · KKU</span><h3>University digital ecosystem</h3><p>Portal, colleges platform, journals and internal systems.</p></a>
+  </div>
+  </div>
+
+
+</div></section>
+
+<!-- TELECOM -->
+<style>
+.sec{padding:48px 0 64px}
+.sec>.wrap>h2{font-size:clamp(28px,4.4vw,48px);font-weight:800;font-stretch:115%;letter-spacing:-.01em;margin:8px 0 14px}
+.sec .intro{font-size:18px;margin-bottom:30px}
+.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.layer{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;border-top:3px solid var(--accent)}
+.layer.alt{border-top-color:var(--signal)}
+.layer h3{font-size:17px;font-stretch:108%;margin:4px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.chips li{font:400 13px var(--body);padding:4px 10px;border-radius:999px;background:var(--soft);color:var(--ink)}
+.chips li.me{background:var(--accent);color:var(--surface)}
+.key{display:flex;gap:16px;flex-wrap:wrap;margin:16px 0 0}
+.key span{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
+.key i{width:14px;height:14px;border-radius:999px;background:var(--soft);display:inline-block}.key i.me{background:var(--accent)}
+</style>
+<section class="view sec" id="expertise"><div class="wrap">
+  <p class="mono">Expertise · Telecom</p>
+  <h2>One order, from the screen to the network</h2>
+  <p class="intro">Eight handoffs every telecom sale depends on. Select a step.</p>
   <div class="route" id="journey">
     <div class="route-head">
-      <h2>One order, eight handoffs</h2>
+      <h2>Order journey</h2>
       <span class="mono">Generic telecom reference flow · select a stop</span>
     </div>
     <div class="stops" id="stops">
@@ -139,34 +220,7 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
     </div>
   </div>
 
-  <div class="facts">
-    <div><span class="mono">Scope today</span><strong>MVNO and Fixed</strong>Every customer-facing digital channel of a Saudi operator.</div>
-    <div><span class="mono">Delivery model</span><strong>Multi-vendor</strong>A lean internal team steering large vendor squads through SLAs.</div>
-    <div><span class="mono">Beyond governance</span><strong>I build tools</strong>Operations consoles and workflow systems designed and shipped in-house.</div>
-    <div><span class="mono">Before telecom ops</span><strong>National platforms</strong>FutureSkills and Code for MCIT, the SDAIA Academy, KKU portals.</div>
-  </div>
-</div></section>
-
-<!-- TELECOM -->
-<style>
-.sec{padding:48px 0 64px}
-.sec>.wrap>h2{font-size:clamp(28px,4.4vw,48px);font-weight:800;font-stretch:115%;letter-spacing:-.01em;margin:8px 0 14px}
-.sec .intro{font-size:18px;margin-bottom:30px}
-.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
-.layer{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;border-top:3px solid var(--accent)}
-.layer.alt{border-top-color:var(--signal)}
-.layer h3{font-size:17px;font-stretch:108%;margin:4px 0 10px}
-.chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
-.chips li{font:400 13px var(--body);padding:4px 10px;border-radius:999px;background:var(--soft);color:var(--ink)}
-.chips li.me{background:var(--accent);color:var(--surface)}
-.key{display:flex;gap:16px;flex-wrap:wrap;margin:16px 0 0}
-.key span{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
-.key i{width:14px;height:14px;border-radius:999px;background:var(--soft);display:inline-block}.key i.me{background:var(--accent)}
-</style>
-<section class="view sec" id="telecom"><div class="wrap">
-  <p class="mono">Telecom</p>
-  <h2>The operator stack, from the screen to the network</h2>
-  <p class="intro">Six layers. Highlighted: run in production.</p>
+  <h2 class="hh">The operator stack</h2>
   <div class="map">
     <div class="layer"><span class="mono">Layer 1</span><h3>Digital channels</h3><ul class="chips"><li class="me">Mobile apps</li><li class="me">Self-care</li><li class="me">eShop and ePurchase</li><li class="me">Dealer portals</li><li class="me">Reseller and partner QR</li><li class="me">CMS and DXP</li></ul></div>
     <div class="layer"><span class="mono">Layer 2</span><h3>BSS</h3><ul class="chips"><li class="me">Product catalogue</li><li class="me">Order capture</li><li class="me">CRM touchpoints</li><li>Rating and charging</li><li>Billing</li><li class="me">Dealer management</li><li class="me">Collections</li></ul></div>
@@ -175,25 +229,9 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
     <div class="layer alt"><span class="mono">Layer 5</span><h3>External parties</h3><ul class="chips"><li class="me">Government identity</li><li class="me">Regulator</li><li class="me">Tax authority</li><li class="me">Payment gateways</li><li class="me">Host network (MVNO)</li><li class="me">Agencies and partners</li></ul></div>
     <div class="layer alt"><span class="mono">Layer 6</span><h3>Run and observe</h3><ul class="chips"><li class="me">24x7 NOC</li><li class="me">APM and tracing</li><li class="me">Synthetic monitoring</li><li class="me">Business KPI dashboards</li><li class="me">Change and release control</li><li class="me">Peak-season readiness</li></ul></div>
   </div>
-  <div class="key"><span><i class="me"></i>Owned or governed in production</span><span><i></i>Worked alongside</span></div>
-</div></section>
+  <div class="key"><span><i class="me"></i>Owned or governed operationally</span><span><i></i>Owned by other teams, worked alongside</span></div>
 
-<!-- INTEGRATIONS -->
-<style>
-.itable{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.itable th{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:left;padding:12px 16px;border-bottom:1px solid var(--line)}
-.itable td{padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
-.itable tr:last-child td{border-bottom:0}
-.itable td:first-child{font:700 15px var(--display);font-stretch:108%;white-space:nowrap}
-.scroll{overflow-x:auto}
-.pat{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:34px}
-.pat div{border-left:3px solid var(--signal);padding:4px 0 4px 14px}
-.pat h3{font-size:16px;margin-bottom:4px}
-.pat p{font-size:15px;color:var(--muted)}
-</style>
-<section class="view sec" id="integrations"><div class="wrap">
-  <p class="mono">Integrations</p>
-  <h2>Government, regulatory, financial and business integrations</h2>
+  <h2 class="hh">Government, regulatory, financial and business integrations</h2>
   <p class="intro">The outside systems every Saudi telecom order depends on.</p>
   <div class="scroll"><table class="itable">
     <thead><tr><th>Area</th><th>Systems</th><th>Used for</th><th>Typical pattern</th></tr></thead>
@@ -215,6 +253,21 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
   </div>
 </div></section>
 
+<!-- INTEGRATIONS -->
+<style>
+.itable{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.itable th{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:left;padding:12px 16px;border-bottom:1px solid var(--line)}
+.itable td{padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
+.itable tr:last-child td{border-bottom:0}
+.itable td:first-child{font:700 15px var(--display);font-stretch:108%;white-space:nowrap}
+.scroll{overflow-x:auto}
+.pat{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:34px}
+.pat div{border-left:3px solid var(--signal);padding:4px 0 4px 14px}
+.pat h3{font-size:16px;margin-bottom:4px}
+.pat p{font-size:15px;color:var(--muted)}
+</style>
+
+
 <!-- EXPERIENCE -->
 <style>
 .tl{position:relative;margin-top:10px;padding-left:28px}
@@ -231,8 +284,8 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
 .edu div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
 .edu strong{display:block;font:700 16px var(--display)}
 </style>
-<section class="view sec" id="experience"><div class="wrap">
-  <p class="mono">Experience</p>
+<section class="view sec" id="career"><div class="wrap">
+  <p class="mono">Career</p>
   <h2>Twenty years, four kinds of platform</h2>
   <p class="intro">Telecom, government, education.</p>
   <div class="tl">
@@ -276,8 +329,8 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
 .proj .chips{margin-top:10px}
 @media (max-width:700px){.proj{grid-template-columns:1fr}}
 </style>
-<section class="view sec" id="projects"><div class="wrap">
-  <p class="mono">Projects</p>
+<section class="view sec" id="portfolio"><div class="wrap">
+  <p class="mono">Portfolio</p>
   <h2>Platforms I led or built</h2>
   <p class="intro">Described at architecture level. Nothing here discloses an employer's internal data.</p>
 
@@ -323,8 +376,8 @@ html.js .view.on{animation:rise .45s cubic-bezier(.2,.7,.2,1)}
 .skills div{border-top:1px solid var(--line);padding-top:12px}
 .skills strong{font:700 15px var(--display);display:block;margin-bottom:6px}
 </style>
-<section class="view sec" id="operations"><div class="wrap">
-  <p class="mono">Operations</p>
+<section class="view sec" id="leadership"><div class="wrap">
+  <p class="mono">Leadership</p>
   <h2>How I run a digital operation</h2>
   <p class="intro">Instrument. Detect. Respond. Learn. Change safely.</p>
   <div class="loop">
@@ -395,13 +448,12 @@ footer{border-top:1px solid var(--line);padding:22px 0;margin-top:20px}
 </style>
 <section class="view sec" id="contact"><div class="wrap">
   <p class="mono">Contact</p>
-  <h2>Talk to me about a role or a platform</h2>
-  <p class="intro">Based in Riyadh. Open to Director and Head-level roles in digital and technology operations in Saudi Arabia.</p>
+  <h2>Let's connect</h2>
+  <p class="intro">Technology leadership, digital transformation, enterprise platforms. Confidential conversations welcome. Riyadh, Saudi Arabia.</p>
   <div class="ct">
     <div class="ways">
       <a class="way" href="mailto:contact@yyahmed.com"><span class="mono">Email</span><strong>contact@yyahmed.com</strong></a>
       <a class="way" href="sms:+966535713989"><span class="mono">SMS or call</span><strong>+966 53 571 3989</strong></a>
-      <a class="way" href="https://wa.me/966535713989" target="_blank" rel="noopener"><span class="mono">WhatsApp</span><strong>Message on WhatsApp</strong></a>
       <a class="way" href="https://www.linkedin.com/in/yoy" target="_blank" rel="noopener"><span class="mono">LinkedIn</span><strong>linkedin.com/in/yoy</strong></a>
     </div>
     <form id="msg">
@@ -411,7 +463,6 @@ footer{border-top:1px solid var(--line);padding:22px 0;margin-top:20px}
       <div class="send">
         <a class="btn fill" id="go-mail" href="mailto:contact@yyahmed.com">Open in email</a>
         <a class="btn" id="go-sms" href="sms:+966535713989">Open as SMS</a>
-        <a class="btn" id="go-wa" href="https://wa.me/966535713989" target="_blank" rel="noopener">Open in WhatsApp</a>
       </div>
       <p class="note">These buttons open your own mail or messaging app with the message filled in. Nothing is sent from this page.</p>
     </form>
@@ -425,9 +476,12 @@ footer{border-top:1px solid var(--line);padding:22px 0;margin-top:20px}
 document.documentElement.classList.add('js');
 // tabs on the hash
 const views=[...document.querySelectorAll('.view')],links=[...document.querySelectorAll('.tabs a')];
-function show(){const id=(location.hash||'#overview').slice(1);const v=views.find(x=>x.id===id)||views[0];
+function show(){const id=(location.hash||'#home').slice(1);const v=views.find(x=>x.id===id)||views[0];
   views.forEach(x=>x.classList.toggle('on',x===v));links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+v.id));window.scrollTo(0,0)}
 addEventListener('hashchange',show);show();
+const mb=document.getElementById('menu'),tb2=document.getElementById('tabs');
+mb.addEventListener('click',()=>{const o=tb2.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'✕':'☰'});
+tb2.addEventListener('click',e=>{if(e.target.closest('a')){tb2.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.textContent='☰'}});
 // theme
 const root=document.documentElement,tb=document.getElementById('theme');
 try{const t=localStorage.getItem('theme');if(t)root.dataset.theme=t}catch(e){}
@@ -461,8 +515,7 @@ const g=id=>document.getElementById(id);
 function build(){const n=g('f-name').value.trim(),o=g('f-org').value.trim(),t=g('f-text').value.trim();
   const body=(t||'')+(n||o?'\n\n'+[n,o].filter(Boolean).join(', '):'');const e=encodeURIComponent;
   g('go-mail').href='mailto:contact@yyahmed.com?subject='+e('Via your website'+(o?' ('+o+')':''))+'&body='+e(body);
-  g('go-sms').href='sms:+966535713989?&body='+e(body);
-  g('go-wa').href='https://wa.me/966535713989?text='+e(body)}
+  g('go-sms').href='sms:+966535713989?&body='+e(body);}
 g('msg').addEventListener('input',build);g('msg').addEventListener('submit',e=>e.preventDefault());
 </script>
 </body>
