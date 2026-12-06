@@ -391,7 +391,7 @@ footer{border-top:1px solid var(--line);padding:22px 0;margin-top:20px}
   <p class="intro">Based in Riyadh. Open to Director and Head-level roles in digital and technology operations in Saudi Arabia.</p>
   <div class="ct">
     <div class="ways">
-      <a class="way" href="mailto:yosri.yahmed@gmail.com"><span class="mono">Email</span><strong>yosri.yahmed@gmail.com</strong></a>
+      <a class="way" href="mailto:contact@yyahmed.com"><span class="mono">Email</span><strong>contact@yyahmed.com</strong></a>
       <a class="way" href="sms:+966535713989"><span class="mono">SMS or call</span><strong>+966 53 571 3989</strong></a>
       <a class="way" href="https://wa.me/966535713989" target="_blank" rel="noopener"><span class="mono">WhatsApp</span><strong>Message on WhatsApp</strong></a>
       <a class="way" href="https://www.linkedin.com/in/yoy" target="_blank" rel="noopener"><span class="mono">LinkedIn</span><strong>linkedin.com/in/yoy</strong></a>
@@ -401,7 +401,7 @@ footer{border-top:1px solid var(--line);padding:22px 0;margin-top:20px}
       <label for="f-org">Company<input id="f-org" autocomplete="organization"></label>
       <label for="f-text">Message<textarea id="f-text"></textarea></label>
       <div class="send">
-        <a class="btn fill" id="go-mail" href="mailto:yosri.yahmed@gmail.com">Open in email</a>
+        <a class="btn fill" id="go-mail" href="mailto:contact@yyahmed.com">Open in email</a>
         <a class="btn" id="go-sms" href="sms:+966535713989">Open as SMS</a>
         <a class="btn" id="go-wa" href="https://wa.me/966535713989" target="_blank" rel="noopener">Open in WhatsApp</a>
       </div>
@@ -452,7 +452,7 @@ document.getElementById('stops').addEventListener('click',e=>{const b=e.target.c
 const g=id=>document.getElementById(id);
 function build(){const n=g('f-name').value.trim(),o=g('f-org').value.trim(),t=g('f-text').value.trim();
   const body=(t||'')+(n||o?'\n\n'+[n,o].filter(Boolean).join(', '):'');const e=encodeURIComponent;
-  g('go-mail').href='mailto:yosri.yahmed@gmail.com?subject='+e('Via your website'+(o?' ('+o+')':''))+'&body='+e(body);
+  g('go-mail').href='mailto:contact@yyahmed.com?subject='+e('Via your website'+(o?' ('+o+')':''))+'&body='+e(body);
   g('go-sms').href='sms:+966535713989?&body='+e(body);
   g('go-wa').href='https://wa.me/966535713989?text='+e(body)}
 g('msg').addEventListener('input',build);g('msg').addEventListener('submit',e=>e.preventDefault());
