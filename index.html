@@ -3,6 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EB742RY4GR"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-EB742RY4GR');
+(function(){function sec(){var id=(location.hash||'#home').slice(1);gtag('event','section_view',{section:id});}
+addEventListener('hashchange',sec);
+document.addEventListener('click',function(e){var a=e.target.closest('a,button');if(!a)return;var h=a.getAttribute('href')||'',n=null,p={};
+if(h.indexOf('mailto:')===0){n=/CV/i.test(h)?'cv_request':'email_click';}
+else if(h.indexOf('sms:')===0){n='sms_click';}
+else if(h.indexOf('linkedin.com')>-1){n='linkedin_click';}
+else if(a.closest('.pf-card,[data-pf]')){n='portfolio_open';p.item=(a.textContent||'').trim().slice(0,60);}
+if(n)gtag('event',n,p);},true);
+document.addEventListener('submit',function(e){if(e.target.id==='msg')gtag('event','contact_form');},true);})();</script>
+
 <title>Yosri Yahmed | Digital Transformation, Operations &amp; AI Technology Leader</title>
 <meta name="description" content="Yosri Yahmed, Head of Digital Operations in Riyadh, Saudi Arabia. 20+ years of technology leadership across digital transformation, telecom BSS/OSS, enterprise architecture, AI-enabled operations and observability.">
 <meta name="robots" content="index, follow, max-image-preview:large">
